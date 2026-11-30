@@ -453,6 +453,14 @@
       "avg_loss_pct": -1.944,
       "recent_samples": [
         {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-11-30",
+          "pct_chg": 0.63,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "605577",
           "name": "龙版传媒",
           "date": "2026-11-27",
@@ -523,14 +531,6 @@
           "pct_chg": 4.05,
           "vol_ratio5": 1.25,
           "close_pos": 0.57
-        },
-        {
-          "code": "603004",
-          "name": "鼎龙科技",
-          "date": "2026-11-27",
-          "pct_chg": 2.91,
-          "vol_ratio5": 1.12,
-          "close_pos": 0.56
         }
       ]
     },
@@ -542,10 +542,10 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "002273",
-          "name": "水晶光电",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-11-30",
-          "pct_chg": 3.81,
+          "pct_chg": 0.21,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -553,23 +553,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-11-30",
-          "pct_chg": -2.05,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-11-30",
-          "pct_chg": 0.7,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-11-30",
-          "pct_chg": 7.33,
+          "pct_chg": -2.14,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -577,7 +561,23 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-11-30",
-          "pct_chg": 2.53,
+          "pct_chg": 1.94,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-11-30",
+          "pct_chg": 3.2,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-11-30",
+          "pct_chg": 6.32,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -585,7 +585,7 @@
           "code": "601127",
           "name": "赛力斯",
           "date": "2026-11-30",
-          "pct_chg": 1.05,
+          "pct_chg": 0.63,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
