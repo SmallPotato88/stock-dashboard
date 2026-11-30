@@ -453,18 +453,18 @@
       "avg_loss_pct": -1.944,
       "recent_samples": [
         {
-          "code": "000988",
-          "name": "华工科技",
+          "code": "603019",
+          "name": "中科曙光",
           "date": "2026-11-30",
-          "pct_chg": 6.57,
+          "pct_chg": 1.09,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "603019",
-          "name": "中科曙光",
+          "code": "000988",
+          "name": "华工科技",
           "date": "2026-11-30",
-          "pct_chg": 1.35,
+          "pct_chg": 6.17,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,7 +545,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-11-30",
-          "pct_chg": 2.09,
+          "pct_chg": 2.33,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -553,7 +553,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-11-30",
-          "pct_chg": -1.21,
+          "pct_chg": -0.69,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
