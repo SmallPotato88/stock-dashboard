@@ -456,7 +456,7 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-11-30",
-          "pct_chg": 7.1,
+          "pct_chg": 7.73,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -542,18 +542,26 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "002273",
-          "name": "水晶光电",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-11-30",
-          "pct_chg": -0.13,
+          "pct_chg": 3.37,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002460",
-          "name": "赣锋锂业",
+          "code": "002273",
+          "name": "水晶光电",
           "date": "2026-11-30",
-          "pct_chg": -0.39,
+          "pct_chg": 0.48,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-11-30",
+          "pct_chg": -0.53,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,15 +569,15 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-11-30",
-          "pct_chg": -1.99,
+          "pct_chg": -1.44,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "002460",
+          "name": "赣锋锂业",
           "date": "2026-11-30",
-          "pct_chg": 2.72,
+          "pct_chg": -0.03,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": -1.85,
           "vol_ratio5": 1.09,
           "close_pos": 0.4
-        },
-        {
-          "code": "605499",
-          "name": "东鹏饮料",
-          "date": "2026-11-27",
-          "pct_chg": 0.07,
-          "vol_ratio5": 1.21,
-          "close_pos": 0.84
         }
       ]
     }
