@@ -544,22 +544,6 @@
         {
           "code": "601021",
           "name": "春秋航空",
-          "date": "2026-11-30",
-          "pct_chg": -0.09,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-11-30",
-          "pct_chg": 3.54,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
           "date": "2026-11-27",
           "pct_chg": -0.09,
           "vol_ratio5": 1.04,
@@ -620,6 +604,22 @@
           "pct_chg": 6.99,
           "vol_ratio5": 0.87,
           "close_pos": 0.95
+        },
+        {
+          "code": "605298",
+          "name": "必得科技",
+          "date": "2026-11-27",
+          "pct_chg": 5.61,
+          "vol_ratio5": 0.74,
+          "close_pos": 0.96
+        },
+        {
+          "code": "605296",
+          "name": "神农集团",
+          "date": "2026-11-27",
+          "pct_chg": 0.0,
+          "vol_ratio5": 1.24,
+          "close_pos": 0.7
         }
       ]
     }
