@@ -542,42 +542,10 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-11-30",
-          "pct_chg": 0.88,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-11-30",
-          "pct_chg": 8.27,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-11-30",
-          "pct_chg": 0.49,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-11-30",
-          "pct_chg": 2.29,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-11-30",
-          "pct_chg": -2.19,
+          "pct_chg": 9.0,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -585,7 +553,39 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-11-30",
-          "pct_chg": 4.11,
+          "pct_chg": 4.42,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-11-30",
+          "pct_chg": 2.68,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-11-30",
+          "pct_chg": 1.04,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-11-30",
+          "pct_chg": 1.17,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-11-30",
+          "pct_chg": -2.01,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
