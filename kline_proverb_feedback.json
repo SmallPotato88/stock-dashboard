@@ -453,10 +453,26 @@
       "avg_loss_pct": -1.944,
       "recent_samples": [
         {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-01",
+          "pct_chg": -0.26,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-01",
+          "pct_chg": -0.84,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-01",
-          "pct_chg": 0.63,
+          "pct_chg": 0.93,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,7 +480,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-01",
-          "pct_chg": -0.59,
+          "pct_chg": -0.95,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -515,22 +531,6 @@
           "pct_chg": 3.24,
           "vol_ratio5": 1.39,
           "close_pos": 0.62
-        },
-        {
-          "code": "605158",
-          "name": "华达新材",
-          "date": "2026-11-30",
-          "pct_chg": 0.88,
-          "vol_ratio5": 1.19,
-          "close_pos": 0.62
-        },
-        {
-          "code": "605138",
-          "name": "盛泰集团",
-          "date": "2026-11-30",
-          "pct_chg": 0.82,
-          "vol_ratio5": 1.11,
-          "close_pos": 0.58
         }
       ]
     },
@@ -545,15 +545,7 @@
           "code": "601127",
           "name": "赛力斯",
           "date": "2026-12-01",
-          "pct_chg": -0.7,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002273",
-          "name": "水晶光电",
-          "date": "2026-12-01",
-          "pct_chg": -0.75,
+          "pct_chg": -0.84,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +612,14 @@
           "pct_chg": 1.75,
           "vol_ratio5": 1.13,
           "close_pos": 0.81
+        },
+        {
+          "code": "605399",
+          "name": "晨光新材",
+          "date": "2026-11-30",
+          "pct_chg": 3.64,
+          "vol_ratio5": 1.06,
+          "close_pos": 0.83
         }
       ]
     }
