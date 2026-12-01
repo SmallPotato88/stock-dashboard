@@ -453,6 +453,30 @@
       "avg_loss_pct": -1.944,
       "recent_samples": [
         {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-01",
+          "pct_chg": -0.39,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-01",
+          "pct_chg": -1.08,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-01",
+          "pct_chg": 0.0,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "605398",
           "name": "新炬网络",
           "date": "2026-11-30",
@@ -507,30 +531,6 @@
           "pct_chg": 0.88,
           "vol_ratio5": 1.19,
           "close_pos": 0.62
-        },
-        {
-          "code": "605138",
-          "name": "盛泰集团",
-          "date": "2026-11-30",
-          "pct_chg": 0.82,
-          "vol_ratio5": 1.11,
-          "close_pos": 0.58
-        },
-        {
-          "code": "605068",
-          "name": "明新旭腾",
-          "date": "2026-11-30",
-          "pct_chg": 1.76,
-          "vol_ratio5": 0.88,
-          "close_pos": 0.62
-        },
-        {
-          "code": "603997",
-          "name": "继峰股份",
-          "date": "2026-11-30",
-          "pct_chg": 4.45,
-          "vol_ratio5": 1.0,
-          "close_pos": 0.59
         }
       ]
     },
@@ -541,6 +541,22 @@
       "avg_win_pct": 2.04,
       "avg_loss_pct": -1.797,
       "recent_samples": [
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-01",
+          "pct_chg": -1.13,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-01",
+          "pct_chg": -1.08,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "603799",
           "name": "华友钴业",
@@ -604,22 +620,6 @@
           "pct_chg": 1.75,
           "vol_ratio5": 1.13,
           "close_pos": 0.81
-        },
-        {
-          "code": "605399",
-          "name": "晨光新材",
-          "date": "2026-11-30",
-          "pct_chg": 3.64,
-          "vol_ratio5": 1.06,
-          "close_pos": 0.83
-        },
-        {
-          "code": "605369",
-          "name": "拱东医疗",
-          "date": "2026-11-30",
-          "pct_chg": 2.22,
-          "vol_ratio5": 1.5,
-          "close_pos": 0.83
         }
       ]
     }
