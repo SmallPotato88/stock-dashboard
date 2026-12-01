@@ -456,7 +456,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-01",
-          "pct_chg": -0.39,
+          "pct_chg": -0.67,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,7 +464,23 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-01",
+          "pct_chg": -1.46,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-01",
           "pct_chg": -1.08,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-01",
+          "pct_chg": 2.27,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +488,15 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-01",
-          "pct_chg": 0.0,
+          "pct_chg": -0.61,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-01",
+          "pct_chg": 0.81,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -507,30 +531,6 @@
           "pct_chg": 3.69,
           "vol_ratio5": 1.15,
           "close_pos": 0.61
-        },
-        {
-          "code": "605169",
-          "name": "洪通燃气",
-          "date": "2026-11-30",
-          "pct_chg": 0.35,
-          "vol_ratio5": 0.9,
-          "close_pos": 0.58
-        },
-        {
-          "code": "605167",
-          "name": "利柏特",
-          "date": "2026-11-30",
-          "pct_chg": 3.24,
-          "vol_ratio5": 1.39,
-          "close_pos": 0.62
-        },
-        {
-          "code": "605158",
-          "name": "华达新材",
-          "date": "2026-11-30",
-          "pct_chg": 0.88,
-          "vol_ratio5": 1.19,
-          "close_pos": 0.62
         }
       ]
     },
@@ -545,15 +545,7 @@
           "code": "601127",
           "name": "赛力斯",
           "date": "2026-12-01",
-          "pct_chg": -1.13,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002273",
-          "name": "水晶光电",
-          "date": "2026-12-01",
-          "pct_chg": -1.08,
+          "pct_chg": -1.2,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +612,14 @@
           "pct_chg": 1.75,
           "vol_ratio5": 1.13,
           "close_pos": 0.81
+        },
+        {
+          "code": "605399",
+          "name": "晨光新材",
+          "date": "2026-11-30",
+          "pct_chg": 3.64,
+          "vol_ratio5": 1.06,
+          "close_pos": 0.83
         }
       ]
     }
