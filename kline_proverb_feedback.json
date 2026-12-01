@@ -1,7 +1,7 @@
 {
   "rules": {
     "长阳放量": {
-      "sample_count": 123237,
+      "sample_count": 123241,
       "avg_next_return_pct": 0.304,
       "win_rate_pct": 46.86,
       "avg_win_pct": 3.599,
@@ -535,7 +535,7 @@
       ]
     },
     "下影线长": {
-      "sample_count": 671197,
+      "sample_count": 671202,
       "avg_next_return_pct": -0.043,
       "win_rate_pct": 45.72,
       "avg_win_pct": 2.04,
