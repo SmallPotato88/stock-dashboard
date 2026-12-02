@@ -453,26 +453,10 @@
       "avg_loss_pct": -1.944,
       "recent_samples": [
         {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-02",
-          "pct_chg": 0.55,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-02",
-          "pct_chg": -1.65,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-02",
-          "pct_chg": -0.71,
+          "pct_chg": -0.65,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -480,7 +464,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-02",
-          "pct_chg": 2.71,
+          "pct_chg": 2.69,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +515,22 @@
           "pct_chg": -2.08,
           "vol_ratio5": 0.88,
           "close_pos": 0.09
+        },
+        {
+          "code": "605589",
+          "name": "圣泉集团",
+          "date": "2026-12-01",
+          "pct_chg": -1.98,
+          "vol_ratio5": 0.99,
+          "close_pos": 0.18
+        },
+        {
+          "code": "605567",
+          "name": "春雪食品",
+          "date": "2026-12-01",
+          "pct_chg": 0.0,
+          "vol_ratio5": 0.75,
+          "close_pos": 0.53
         }
       ]
     },
