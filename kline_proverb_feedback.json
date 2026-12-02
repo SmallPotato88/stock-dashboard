@@ -456,23 +456,7 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-02",
-          "pct_chg": -1.53,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-02",
-          "pct_chg": 0.76,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-02",
-          "pct_chg": 3.22,
+          "pct_chg": -1.38,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +515,22 @@
           "pct_chg": -1.98,
           "vol_ratio5": 0.99,
           "close_pos": 0.18
+        },
+        {
+          "code": "605567",
+          "name": "春雪食品",
+          "date": "2026-12-01",
+          "pct_chg": 0.0,
+          "vol_ratio5": 0.75,
+          "close_pos": 0.53
+        },
+        {
+          "code": "605566",
+          "name": "福莱蒽特",
+          "date": "2026-12-01",
+          "pct_chg": 0.38,
+          "vol_ratio5": 0.96,
+          "close_pos": 0.6
         }
       ]
     },
@@ -542,10 +542,10 @@
       "avg_loss_pct": -1.796,
       "recent_samples": [
         {
-          "code": "000933",
-          "name": "神火股份",
+          "code": "002273",
+          "name": "水晶光电",
           "date": "2026-12-02",
-          "pct_chg": 0.23,
+          "pct_chg": -3.1,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -553,7 +553,15 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-02",
-          "pct_chg": -1.22,
+          "pct_chg": -1.02,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-02",
+          "pct_chg": 0.18,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": 0.58,
           "vol_ratio5": 1.14,
           "close_pos": 0.42
-        },
-        {
-          "code": "605377",
-          "name": "华旺科技",
-          "date": "2026-12-01",
-          "pct_chg": 1.6,
-          "vol_ratio5": 1.08,
-          "close_pos": 0.7
         }
       ]
     }
