@@ -728,5 +728,10 @@
     "fetched_at": "2026-12-01T15:55:56",
     "is_trading_day": true,
     "source": "canonical_premarket_safe_checker"
+  },
+  "2026-12-02": {
+    "fetched_at": "2026-12-02T09:00:10",
+    "is_trading_day": true,
+    "source": "canonical_premarket_safe_checker"
   }
 }
