@@ -456,7 +456,15 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-02",
-          "pct_chg": -0.65,
+          "pct_chg": -0.68,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-02",
+          "pct_chg": 2.18,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,7 +472,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-02",
-          "pct_chg": 2.69,
+          "pct_chg": 2.05,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -523,14 +531,6 @@
           "pct_chg": -1.98,
           "vol_ratio5": 0.99,
           "close_pos": 0.18
-        },
-        {
-          "code": "605567",
-          "name": "春雪食品",
-          "date": "2026-12-01",
-          "pct_chg": 0.0,
-          "vol_ratio5": 0.75,
-          "close_pos": 0.53
         }
       ]
     },
