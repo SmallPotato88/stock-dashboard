@@ -456,15 +456,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-02",
-          "pct_chg": 2.04,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-02",
-          "pct_chg": 1.92,
+          "pct_chg": 2.0,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,15 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-02",
-          "pct_chg": 5.52,
+          "pct_chg": 5.06,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-02",
+          "pct_chg": 1.42,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -541,6 +541,14 @@
       "avg_win_pct": 2.039,
       "avg_loss_pct": -1.796,
       "recent_samples": [
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-02",
+          "pct_chg": -0.73,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "601127",
           "name": "赛力斯",
@@ -612,14 +620,6 @@
           "pct_chg": -0.38,
           "vol_ratio5": 0.72,
           "close_pos": 0.46
-        },
-        {
-          "code": "605368",
-          "name": "蓝天燃气",
-          "date": "2026-12-01",
-          "pct_chg": 0.34,
-          "vol_ratio5": 0.92,
-          "close_pos": 1.0
         }
       ]
     }
