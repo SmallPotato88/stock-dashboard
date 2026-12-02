@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:56:23",
+  "generated_at": "2026-12-02T11:12:39",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-01",
     "latest_indicator_date": "2026-12-01",
     "latest_signal_trade_date": "2026-12-01",
-    "dashboard_generated_at": "2026-12-02T10:51:04",
+    "dashboard_generated_at": "2026-12-02T10:56:25",
     "dashboard_trade_date": "2026-12-01",
     "dashboard_data_date": "2026-12-01",
-    "realtime_snapshot_generated_at": "2026-12-02T10:51:14",
+    "realtime_snapshot_generated_at": "2026-12-02T10:56:39",
     "stock_detail_count": 101,
     "watchlist_count": 9,
     "main_non_st": 3119,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-02T10:53:02",
+      "latest_fetched_at": "2026-12-02T11:06:33",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 116,
-      "bytes_sampled": 465
+      "latency_ms": 125,
+      "bytes_sampled": 462
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 125,
+      "latency_ms": 149,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 291,
+      "latency_ms": 248,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 4271,
+      "latency_ms": 2123,
       "bytes_sampled": 512
     }
   },
@@ -118,14 +118,14 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 4271,
+      "latency_ms": 2123,
       "bytes_sampled": 512
     },
     "github_repo_head": {
-      "ok": false,
+      "ok": true,
       "remote": "origin",
-      "head": null,
-      "error": "TimeoutExpired(['git', 'ls-remote', 'origin', 'HEAD'], 20)"
+      "head": "d0293956a62cb4f2e8b22663fef1ded616869346",
+      "error": ""
     },
     "gitee_repo_head": {
       "ok": true,
