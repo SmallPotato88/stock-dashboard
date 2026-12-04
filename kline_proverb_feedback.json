@@ -1,7 +1,7 @@
 {
   "rules": {
     "长阳放量": {
-      "sample_count": 123632,
+      "sample_count": 123606,
       "avg_next_return_pct": 0.302,
       "win_rate_pct": 46.77,
       "avg_win_pct": 3.598,
@@ -90,7 +90,7 @@
       ]
     },
     "长阴放量": {
-      "sample_count": 53685,
+      "sample_count": 53661,
       "avg_next_return_pct": 0.024,
       "win_rate_pct": 50.9,
       "avg_win_pct": 2.84,
@@ -138,7 +138,7 @@
         },
         {
           "code": "600801",
-          "name": "XD华新建",
+          "name": "华新建材",
           "date": "2026-12-02",
           "pct_chg": -4.86,
           "vol_ratio5": 1.58,
@@ -179,9 +179,9 @@
       ]
     },
     "缩量回调": {
-      "sample_count": 106682,
-      "avg_next_return_pct": -0.05,
-      "win_rate_pct": 46.27,
+      "sample_count": 106651,
+      "avg_next_return_pct": -0.049,
+      "win_rate_pct": 46.28,
       "avg_win_pct": 1.951,
       "avg_loss_pct": -1.772,
       "recent_samples": [
@@ -268,8 +268,8 @@
       ]
     },
     "放量滞涨": {
-      "sample_count": 24842,
-      "avg_next_return_pct": 0.258,
+      "sample_count": 24837,
+      "avg_next_return_pct": 0.259,
       "win_rate_pct": 47.23,
       "avg_win_pct": 2.761,
       "avg_loss_pct": -1.981,
@@ -357,7 +357,7 @@
       ]
     },
     "低位放量": {
-      "sample_count": 117934,
+      "sample_count": 117878,
       "avg_next_return_pct": 0.176,
       "win_rate_pct": 51.48,
       "avg_win_pct": 2.539,
@@ -405,7 +405,7 @@
         },
         {
           "code": "600801",
-          "name": "XD华新建",
+          "name": "华新建材",
           "date": "2026-12-02",
           "pct_chg": -4.86,
           "vol_ratio5": 1.58,
@@ -446,10 +446,10 @@
       ]
     },
     "上影线长": {
-      "sample_count": 795250,
+      "sample_count": 795011,
       "avg_next_return_pct": -0.006,
       "win_rate_pct": 47.74,
-      "avg_win_pct": 2.114,
+      "avg_win_pct": 2.115,
       "avg_loss_pct": -1.943,
       "recent_samples": [
         {
@@ -461,18 +461,10 @@
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-12-04",
-          "pct_chg": -1.03,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002273",
-          "name": "水晶光电",
-          "date": "2026-12-04",
-          "pct_chg": -0.79,
+          "pct_chg": 1.74,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -493,10 +485,18 @@
           "close_pos": 0.0
         },
         {
-          "code": "603799",
-          "name": "华友钴业",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-04",
-          "pct_chg": 1.74,
+          "pct_chg": -1.03,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-04",
+          "pct_chg": -0.79,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -535,12 +535,20 @@
       ]
     },
     "下影线长": {
-      "sample_count": 673663,
+      "sample_count": 673440,
       "avg_next_return_pct": -0.043,
       "win_rate_pct": 45.71,
       "avg_win_pct": 2.039,
       "avg_loss_pct": -1.795,
       "recent_samples": [
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-04",
+          "pct_chg": -0.73,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "002460",
           "name": "赣锋锂业",
@@ -554,14 +562,6 @@
           "name": "春秋航空",
           "date": "2026-12-04",
           "pct_chg": 0.27,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-12-04",
-          "pct_chg": -0.73,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
