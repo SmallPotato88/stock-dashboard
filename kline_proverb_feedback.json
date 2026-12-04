@@ -453,26 +453,18 @@
       "avg_loss_pct": -1.943,
       "recent_samples": [
         {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-04",
-          "pct_chg": -0.07,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-04",
-          "pct_chg": -2.06,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-04",
-          "pct_chg": -0.53,
+          "pct_chg": -0.84,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-04",
+          "pct_chg": -0.6,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": -1.13,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-02",
+          "pct_chg": -1.68,
+          "vol_ratio5": 0.76,
+          "close_pos": 0.25
         }
       ]
     },
