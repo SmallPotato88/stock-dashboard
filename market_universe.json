@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T09:10:44",
+  "generated_at": "2026-12-04T09:15:44",
   "data_date": "2026-12-02",
   "scale": {
     "total_securities": 5931,
     "main_board": 3488,
-    "main_non_st": 3120,
+    "main_non_st": 3119,
     "daily_bar_codes_total": 5423,
     "indicator_codes_latest": 5384,
-    "main_non_st_with_indicator_today": 3053,
+    "main_non_st_with_indicator_today": 3052,
     "today_coverage_pct": 97.85,
-    "effective_main_non_st": 3053,
-    "effective_main_non_st_with_indicator_today": 3053,
+    "effective_main_non_st": 3052,
+    "effective_main_non_st_with_indicator_today": 3052,
     "effective_coverage_pct": 100.0,
     "explainable_missing_latest": 67,
     "missing_latest_sample": [
@@ -155,12 +155,12 @@
         "bars": 0
       }
     ],
-    "industry_filled": 3120,
+    "industry_filled": 3119,
     "industry_filled_pct": 100.0,
     "strategy_candidates": 150
   },
   "classification_universe": "主板非ST 且 当日有 daily_bars + indicators_daily",
-  "classification_size": 3053,
+  "classification_size": 3052,
   "classification": {
     "change_distribution": {
       "涨停(>=9.8%)": 73,
@@ -168,7 +168,7 @@
       "中涨(3%-5%)": 244,
       "小涨(0-3%)": 1403,
       "平盘": 126,
-      "小跌(0-3%)": 1068,
+      "小跌(0-3%)": 1067,
       "中跌(3%-5%)": 47,
       "大跌(5%-9.8%)": 12,
       "跌停(<=-9.8%)": 0,
@@ -179,7 +179,7 @@
       "10-20亿": 142,
       "5-10亿": 222,
       "1-5亿": 1117,
-      "<1亿": 1490,
+      "<1亿": 1489,
       "无数据": 0
     },
     "turnover_distribution": {
@@ -187,7 +187,7 @@
       "5-10%": 268,
       "3-5%": 350,
       "1-3%": 1254,
-      "<1%": 1035,
+      "<1%": 1034,
       "无数据": 0
     },
     "trend_stage": {
@@ -195,14 +195,14 @@
       "多头(收>MA20,>MA60)": 167,
       "弱多头(收>MA20,<MA60)": 586,
       "弱空头(收<MA20,>MA60)": 142,
-      "空头(收<MA20,<MA60)": 1910,
+      "空头(收<MA20,<MA60)": 1909,
       "无数据": 4
     },
     "rsi_risk": {
       "超买(>=80)": 7,
       "偏强(60-80)": 169,
       "中性(40-60)": 2281,
-      "偏弱(20-40)": 595,
+      "偏弱(20-40)": 594,
       "超卖(<=20)": 1,
       "无数据": 0
     },
@@ -214,19 +214,19 @@
       "放量不涨": 25,
       "缩量不跌": 1018,
       "无数据": 0,
-      "中性量价": 1157
+      "中性量价": 1156
     },
     "gap_distribution": {
       "高开>2%(向上跳空)": 97,
       "高开0.5-2%": 745,
-      "平开": 1793,
+      "平开": 1792,
       "低开0.5-2%": 345,
       "低开>2%(向下跳空)": 73,
       "无数据": 0
     },
     "risk_flags": {
-      "跌破MA20": 2056,
-      "跌破MA60": 2496,
+      "跌破MA20": 2055,
+      "跌破MA60": 2495,
       "近20日高位(>=95%)": 127,
       "近20日低位(<=5%)": 54,
       "涨停": 73,
@@ -238,7 +238,7 @@
   "top_industries": [
     {
       "name": "C 制造业",
-      "count": 189
+      "count": 188
     },
     {
       "name": "汽车零部件",
@@ -566,23 +566,23 @@
   },
   "market_temperature": {
     "date": "2026-12-02",
-    "universe_count": 5384,
+    "universe_count": 5383,
     "advancers": 3399,
-    "decliners": 1471,
+    "decliners": 1470,
     "flat_count": 514,
-    "avg_pct_chg": 1.2068369600494857,
-    "median_pct_chg": 0.7032221690517013,
-    "up_ratio": 63.13150074294205,
-    "above_ma20_ratio": 40.45319465081724,
-    "above_ma60_ratio": 17.75631500742942,
-    "high20_ratio": 2.395988112927192,
+    "avg_pct_chg": 1.2073303860800206,
+    "median_pct_chg": 0.703456640388112,
+    "up_ratio": 63.14322868289059,
+    "above_ma20_ratio": 40.460709641463865,
+    "above_ma60_ratio": 17.759613598365224,
+    "high20_ratio": 2.3964332156789894,
     "strong_count": 895,
     "weak_count": 90,
-    "total_amount": 32185996285527.0,
-    "market_score": 48.10739605977208,
+    "total_amount": 32185953659863.0,
+    "market_score": 48.11501373519181,
     "market_state": "谨慎",
     "reasons_json": "[\"上涨占比63.1%\", \"MA20上方40.5%\", \"MA60上方17.8%\", \"20日高附近2.4%\", \"均涨幅1.21%\", \"强/弱股895/90\"]",
-    "created_at": "2026-12-04 01:10:42"
+    "created_at": "2026-12-04 01:15:41"
   },
   "sector_hot": [
     {
@@ -1250,7 +1250,7 @@
       },
       {
         "code": "600801",
-        "name": "XD华新建",
+        "name": "华新建材",
         "industry": "水泥",
         "float_mv": 34280000000.0,
         "close": 25.44,
