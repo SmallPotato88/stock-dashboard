@@ -542,6 +542,22 @@
       "avg_loss_pct": -1.795,
       "recent_samples": [
         {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-04",
+          "pct_chg": 0.23,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-04",
+          "pct_chg": -0.91,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-03",
@@ -604,22 +620,6 @@
           "pct_chg": 5.86,
           "vol_ratio5": 1.7,
           "close_pos": 0.36
-        },
-        {
-          "code": "605577",
-          "name": "龙版传媒",
-          "date": "2026-12-02",
-          "pct_chg": 0.94,
-          "vol_ratio5": 0.75,
-          "close_pos": 0.56
-        },
-        {
-          "code": "605566",
-          "name": "福莱蒽特",
-          "date": "2026-12-02",
-          "pct_chg": -0.3,
-          "vol_ratio5": 0.78,
-          "close_pos": 0.42
         }
       ]
     }
