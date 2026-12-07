@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T15:05:28",
-  "latest_bar_date": "2026-12-02",
-  "latest_indicator_date": "2026-12-02",
+  "generated_at": "2026-12-07T09:02:03",
+  "latest_bar_date": "2026-12-04",
+  "latest_indicator_date": "2026-12-04",
   "latest_signal_trade_date": "2026-12-04",
-  "latest_scan_ts": "2026-12-04T14:39:41",
-  "candidate_count": 50,
-  "data_age_days": 2,
+  "latest_scan_ts": "2026-12-04T15:45:54",
+  "candidate_count": 150,
+  "data_age_days": 3,
   "main_non_st": 3119,
-  "main_non_st_latest_bar": 3052,
-  "main_non_st_latest_indicator": 3052,
-  "main_non_st_indicator_coverage_pct": 97.85,
-  "effective_main_non_st": 3052,
-  "effective_main_non_st_latest_indicator": 3052,
+  "main_non_st_latest_bar": 3053,
+  "main_non_st_latest_indicator": 3053,
+  "main_non_st_indicator_coverage_pct": 97.88,
+  "effective_main_non_st": 3053,
+  "effective_main_non_st_latest_indicator": 3053,
   "effective_indicator_coverage_pct": 100.0,
-  "explainable_missing_latest": 67,
+  "explainable_missing_latest": 66,
   "stale_main_non_st_sample": [
     {
       "code": "000003",
@@ -124,28 +124,23 @@
       "bars": 0
     },
     {
-      "code": "000698",
-      "name": "沈阳化工",
+      "code": "000748",
+      "name": "长城信息",
       "max_date": null,
       "bars": 0
     },
     {
-      "code": "000748",
-      "name": "长城信息",
+      "code": "000763",
+      "name": "锦州石化",
       "max_date": null,
       "bars": 0
     }
   ],
   "alerts": [
     {
-      "level": "P0",
-      "item": "策略候选日期落后于日K",
-      "detail": "candidate_signals=2026-12-04, daily_bars=2026-12-02"
-    },
-    {
       "level": "P2",
       "item": "主板非ST原始覆盖率低于99%",
-      "detail": "97.85%；有效应采覆盖率100.0%，可解释缺失67只"
+      "detail": "97.88%；有效应采覆盖率100.0%，可解释缺失66只"
     }
   ],
   "status": "warn"
