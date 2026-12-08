@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:51:48",
+  "generated_at": "2026-12-08T14:56:54",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-07",
     "latest_indicator_date": "2026-12-07",
     "latest_signal_trade_date": "2026-12-08",
-    "dashboard_generated_at": "2026-12-08T14:46:51",
+    "dashboard_generated_at": "2026-12-08T14:51:50",
     "dashboard_trade_date": "2026-12-08",
     "dashboard_data_date": "2026-12-07",
-    "realtime_snapshot_generated_at": "2026-12-08T14:47:06",
+    "realtime_snapshot_generated_at": "2026-12-08T14:52:02",
     "stock_detail_count": 50,
     "watchlist_count": 9,
     "main_non_st": 3119,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-08T14:48:57",
+      "latest_fetched_at": "2026-12-08T14:53:52",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 112,
-      "bytes_sampled": 465
+      "latency_ms": 111,
+      "bytes_sampled": 464
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 34,
+      "latency_ms": 126,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 168,
+      "latency_ms": 225,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 4125,
+      "latency_ms": 9459,
       "bytes_sampled": 512
     }
   },
@@ -118,13 +118,13 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 4125,
+      "latency_ms": 9459,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "59e8e0e145500843b31d98fca89ab5f814ced810",
+      "head": "c7a598e47407a3c5c6e6a080c9d17b718e87e657",
       "error": ""
     },
     "gitee_repo_head": {
