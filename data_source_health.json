@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:51:39",
+  "generated_at": "2026-12-08T09:02:15",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-07",
     "latest_indicator_date": "2026-12-07",
     "latest_signal_trade_date": "2026-12-07",
-    "dashboard_generated_at": "2026-12-07T15:48:19",
+    "dashboard_generated_at": "2026-12-07T15:51:41",
     "dashboard_trade_date": "2026-12-07",
     "dashboard_data_date": "2026-12-07",
-    "realtime_snapshot_generated_at": "2026-12-07T15:48:20",
+    "realtime_snapshot_generated_at": "2026-12-07T15:51:42",
     "stock_detail_count": 97,
     "watchlist_count": 9,
     "main_non_st": 3119,
@@ -30,7 +30,7 @@
       "table": "quote_enrichment",
       "rows": 5073,
       "latest_fetched_at": "2026-12-07T14:58:33",
-      "age_days": 0,
+      "age_days": 1,
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "table": "baidu_kline_enrichment",
       "rows": 3,
       "latest_fetched_at": "2026-05-22 16:18:42",
-      "age_days": 199,
+      "age_days": 200,
       "status": "warn"
     },
     {
@@ -48,7 +48,7 @@
       "table": "stock_risk_enrichment",
       "rows": 97,
       "latest_fetched_at": "2026-05-27 06:46:46",
-      "age_days": 194,
+      "age_days": 195,
       "status": "warn"
     },
     {
@@ -57,7 +57,7 @@
       "table": "stock_news_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 60,
+      "age_days": 61,
       "status": "warn"
     },
     {
@@ -66,7 +66,7 @@
       "table": "stock_moneyflow_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 60,
+      "age_days": 61,
       "status": "warn"
     },
     {
@@ -75,7 +75,7 @@
       "table": "stock_research_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 60,
+      "age_days": 61,
       "status": "warn"
     },
     {
@@ -84,7 +84,7 @@
       "table": "market_signal_enrichment",
       "rows": 1,
       "latest_fetched_at": "2026-05-27 06:46:47",
-      "age_days": 194,
+      "age_days": 195,
       "status": "warn"
     }
   ],
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 125,
+      "latency_ms": 109,
       "bytes_sampled": 467
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 148,
+      "latency_ms": 146,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 1428,
+      "latency_ms": 170,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 2286,
+      "latency_ms": 1058,
       "bytes_sampled": 512
     }
   },
@@ -118,7 +118,7 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 2286,
+      "latency_ms": 1058,
       "bytes_sampled": 512
     },
     "github_repo_head": {
