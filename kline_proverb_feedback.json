@@ -542,34 +542,18 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-08",
-          "pct_chg": 0.71,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-08",
-          "pct_chg": 0.37,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-08",
-          "pct_chg": 2.21,
+          "pct_chg": 1.92,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "000988",
-          "name": "华工科技",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-08",
-          "pct_chg": 1.38,
+          "pct_chg": 0.11,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -577,7 +561,31 @@
           "code": "601127",
           "name": "赛力斯",
           "date": "2026-12-08",
-          "pct_chg": 1.99,
+          "pct_chg": 2.04,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-08",
+          "pct_chg": 0.94,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-08",
+          "pct_chg": 0.11,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-08",
+          "pct_chg": 0.19,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": 0.69,
           "vol_ratio5": 0.75,
           "close_pos": 0.74
-        },
-        {
-          "code": "605300",
-          "name": "佳禾食品",
-          "date": "2026-12-07",
-          "pct_chg": -0.78,
-          "vol_ratio5": 1.09,
-          "close_pos": 0.36
         }
       ]
     }
