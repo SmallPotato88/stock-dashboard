@@ -456,15 +456,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-08",
-          "pct_chg": -0.58,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-12-08",
-          "pct_chg": 0.33,
+          "pct_chg": -0.55,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": 1.71,
           "vol_ratio5": 0.96,
           "close_pos": 0.64
+        },
+        {
+          "code": "605589",
+          "name": "圣泉集团",
+          "date": "2026-12-07",
+          "pct_chg": -4.04,
+          "vol_ratio5": 0.81,
+          "close_pos": 0.15
         }
       ]
     },
@@ -542,10 +542,34 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
+          "code": "601127",
+          "name": "赛力斯",
           "date": "2026-12-08",
-          "pct_chg": -0.31,
+          "pct_chg": -1.01,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-08",
+          "pct_chg": -0.13,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-08",
+          "pct_chg": -1.37,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-08",
+          "pct_chg": -0.62,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -596,30 +620,6 @@
           "pct_chg": -0.38,
           "vol_ratio5": 0.96,
           "close_pos": 0.45
-        },
-        {
-          "code": "605228",
-          "name": "神通科技",
-          "date": "2026-12-07",
-          "pct_chg": -2.56,
-          "vol_ratio5": 1.09,
-          "close_pos": 0.41
-        },
-        {
-          "code": "605218",
-          "name": "伟时电子",
-          "date": "2026-12-07",
-          "pct_chg": -2.8,
-          "vol_ratio5": 0.85,
-          "close_pos": 0.36
-        },
-        {
-          "code": "605196",
-          "name": "华通线缆",
-          "date": "2026-12-07",
-          "pct_chg": -0.52,
-          "vol_ratio5": 0.7,
-          "close_pos": 0.47
         }
       ]
     }
