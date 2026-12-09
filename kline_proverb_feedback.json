@@ -453,18 +453,18 @@
       "avg_loss_pct": -1.951,
       "recent_samples": [
         {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-09",
-          "pct_chg": 4.27,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-09",
           "pct_chg": -1.8,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-09",
+          "pct_chg": 4.19,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -542,18 +542,18 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-09",
-          "pct_chg": -1.97,
+          "pct_chg": -1.49,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-12-09",
-          "pct_chg": -1.52,
+          "pct_chg": -1.94,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +561,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-09",
-          "pct_chg": -1.28,
+          "pct_chg": -1.25,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
