@@ -453,10 +453,18 @@
       "avg_loss_pct": -1.951,
       "recent_samples": [
         {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-09",
+          "pct_chg": 4.11,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-09",
-          "pct_chg": -1.94,
+          "pct_chg": -2.02,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,23 +472,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-09",
-          "pct_chg": -0.93,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-09",
-          "pct_chg": 4.16,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-09",
-          "pct_chg": -1.58,
+          "pct_chg": -1.17,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -488,7 +480,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-09",
-          "pct_chg": -0.32,
+          "pct_chg": -0.51,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -496,7 +488,15 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-09",
-          "pct_chg": -1.52,
+          "pct_chg": -1.64,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-09",
+          "pct_chg": -1.85,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
