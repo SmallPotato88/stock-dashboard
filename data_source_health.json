@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:19:34",
+  "generated_at": "2026-12-09T15:51:15",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -8,14 +8,14 @@
     "core_principle": "多源直连 + 字段统一 + 新鲜度 + fallback + AI结构化数据包"
   },
   "freshness": {
-    "latest_bar_date": "2026-12-08",
-    "latest_indicator_date": "2026-12-08",
+    "latest_bar_date": "2026-12-09",
+    "latest_indicator_date": "2026-12-09",
     "latest_signal_trade_date": "2026-12-09",
-    "dashboard_generated_at": "2026-12-09T15:09:06",
+    "dashboard_generated_at": "2026-12-09T15:47:13",
     "dashboard_trade_date": "2026-12-09",
-    "dashboard_data_date": "2026-12-08",
-    "realtime_snapshot_generated_at": "2026-12-09T15:09:06",
-    "stock_detail_count": 50,
+    "dashboard_data_date": "2026-12-09",
+    "realtime_snapshot_generated_at": "2026-12-09T15:47:13",
+    "stock_detail_count": 105,
     "watchlist_count": 9,
     "main_non_st": 3118,
     "main_non_st_latest_bar": 3052,
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 123,
-      "bytes_sampled": 464
+      "latency_ms": 132,
+      "bytes_sampled": 466
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 29,
+      "latency_ms": 32,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 246,
+      "latency_ms": 192,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 5766,
+      "latency_ms": 3203,
       "bytes_sampled": 512
     }
   },
@@ -118,13 +118,13 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 5766,
+      "latency_ms": 3203,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "8e5dd21b07d56834279dc53fbbc35cf0a034e307",
+      "head": "9978fde1e248bca3726cf7f050697a9a6456c0da",
       "error": ""
     },
     "gitee_repo_head": {
@@ -136,8 +136,8 @@
   },
   "system_health_summary": {
     "status": "warn",
-    "latest_bar_date": "2026-12-08",
-    "latest_indicator_date": "2026-12-08",
+    "latest_bar_date": "2026-12-09",
+    "latest_indicator_date": "2026-12-09",
     "main_non_st_indicator_coverage_pct": 97.88
   },
   "governance": {

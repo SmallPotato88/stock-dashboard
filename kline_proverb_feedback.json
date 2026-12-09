@@ -1,279 +1,303 @@
 {
   "rules": {
     "长阳放量": {
-      "sample_count": 123552,
-      "avg_next_return_pct": 0.299,
-      "win_rate_pct": 46.78,
-      "avg_win_pct": 3.6,
-      "avg_loss_pct": -2.602,
+      "sample_count": 123751,
+      "avg_next_return_pct": 0.297,
+      "win_rate_pct": 46.72,
+      "avg_win_pct": 3.601,
+      "avg_loss_pct": -2.6,
       "recent_samples": [
         {
-          "code": "605599",
-          "name": "菜百股份",
-          "date": "2026-12-08",
-          "pct_chg": 3.85,
-          "vol_ratio5": 1.27,
-          "close_pos": 0.93
-        },
-        {
-          "code": "605567",
-          "name": "春雪食品",
-          "date": "2026-12-08",
-          "pct_chg": 5.1,
-          "vol_ratio5": 1.3,
-          "close_pos": 0.95
-        },
-        {
-          "code": "605555",
-          "name": "德昌股份",
-          "date": "2026-12-08",
-          "pct_chg": 6.22,
-          "vol_ratio5": 1.52,
-          "close_pos": 0.92
-        },
-        {
-          "code": "605339",
-          "name": "南侨食品",
-          "date": "2026-12-08",
-          "pct_chg": 4.38,
-          "vol_ratio5": 1.38,
-          "close_pos": 0.81
-        },
-        {
-          "code": "605337",
-          "name": "李子园",
-          "date": "2026-12-08",
-          "pct_chg": 3.79,
-          "vol_ratio5": 1.45,
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-09",
+          "pct_chg": 4.23,
+          "vol_ratio5": 1.76,
           "close_pos": 0.64
         },
         {
-          "code": "605222",
-          "name": "起帆电缆",
-          "date": "2026-12-08",
-          "pct_chg": 7.14,
-          "vol_ratio5": 1.26,
-          "close_pos": 0.97
-        },
-        {
-          "code": "605188",
-          "name": "国光连锁",
-          "date": "2026-12-08",
-          "pct_chg": 4.1,
-          "vol_ratio5": 1.6,
-          "close_pos": 1.0
-        },
-        {
-          "code": "605179",
-          "name": "一鸣食品",
-          "date": "2026-12-08",
-          "pct_chg": 10.01,
+          "code": "605366",
+          "name": "宏柏新材",
+          "date": "2026-12-09",
+          "pct_chg": 10.08,
           "vol_ratio5": 1.63,
           "close_pos": 1.0
         },
         {
-          "code": "605122",
-          "name": "四方新材",
-          "date": "2026-12-08",
+          "code": "605298",
+          "name": "必得科技",
+          "date": "2026-12-09",
+          "pct_chg": 4.74,
+          "vol_ratio5": 1.47,
+          "close_pos": 0.8
+        },
+        {
+          "code": "603991",
+          "name": "领先股份",
+          "date": "2026-12-09",
+          "pct_chg": 3.91,
+          "vol_ratio5": 1.44,
+          "close_pos": 0.48
+        },
+        {
+          "code": "603988",
+          "name": "中电电机",
+          "date": "2026-12-09",
+          "pct_chg": 6.24,
+          "vol_ratio5": 2.07,
+          "close_pos": 0.65
+        },
+        {
+          "code": "603955",
+          "name": "灵动股份",
+          "date": "2026-12-09",
           "pct_chg": 10.0,
-          "vol_ratio5": 1.87,
+          "vol_ratio5": 1.24,
           "close_pos": 1.0
         },
         {
-          "code": "605111",
-          "name": "新洁能",
-          "date": "2026-12-08",
-          "pct_chg": 8.16,
-          "vol_ratio5": 1.51,
+          "code": "603929",
+          "name": "亚翔集成",
+          "date": "2026-12-09",
+          "pct_chg": 10.0,
+          "vol_ratio5": 1.7,
+          "close_pos": 1.0
+        },
+        {
+          "code": "603915",
+          "name": "国茂股份",
+          "date": "2026-12-09",
+          "pct_chg": 5.92,
+          "vol_ratio5": 1.97,
+          "close_pos": 0.81
+        },
+        {
+          "code": "603709",
+          "name": "中源家居",
+          "date": "2026-12-09",
+          "pct_chg": 5.99,
+          "vol_ratio5": 1.77,
           "close_pos": 0.83
+        },
+        {
+          "code": "603707",
+          "name": "健友股份",
+          "date": "2026-12-09",
+          "pct_chg": 4.96,
+          "vol_ratio5": 2.26,
+          "close_pos": 0.85
         }
       ]
     },
     "长阴放量": {
-      "sample_count": 52887,
-      "avg_next_return_pct": -0.098,
-      "win_rate_pct": 49.9,
-      "avg_win_pct": 2.7,
-      "avg_loss_pct": -2.884,
+      "sample_count": 52834,
+      "avg_next_return_pct": -0.097,
+      "win_rate_pct": 49.91,
+      "avg_win_pct": 2.699,
+      "avg_loss_pct": -2.883,
       "recent_samples": [
         {
-          "code": "605117",
-          "name": "德业股份",
-          "date": "2026-12-08",
-          "pct_chg": -9.81,
-          "vol_ratio5": 2.22,
-          "close_pos": 0.01
+          "code": "605599",
+          "name": "菜百股份",
+          "date": "2026-12-09",
+          "pct_chg": -3.23,
+          "vol_ratio5": 1.25,
+          "close_pos": 0.0
         },
         {
-          "code": "603151",
-          "name": "邦基科技",
-          "date": "2026-12-08",
-          "pct_chg": -5.77,
-          "vol_ratio5": 1.29,
-          "close_pos": 0.3
+          "code": "605388",
+          "name": "均瑶健康",
+          "date": "2026-12-09",
+          "pct_chg": -4.07,
+          "vol_ratio5": 2.66,
+          "close_pos": 0.4
         },
         {
-          "code": "603030",
-          "name": "全筑股份",
-          "date": "2026-12-08",
-          "pct_chg": -9.19,
-          "vol_ratio5": 1.76,
-          "close_pos": 0.1
-        },
-        {
-          "code": "601965",
-          "name": "中国汽研",
-          "date": "2026-12-08",
-          "pct_chg": -3.99,
-          "vol_ratio5": 1.94,
-          "close_pos": 0.19
-        },
-        {
-          "code": "600809",
-          "name": "山西汾酒",
-          "date": "2026-12-08",
-          "pct_chg": -4.69,
+          "code": "605188",
+          "name": "国光连锁",
+          "date": "2026-12-09",
+          "pct_chg": -4.33,
           "vol_ratio5": 1.22,
-          "close_pos": 0.18
+          "close_pos": 0.15
         },
         {
-          "code": "600120",
-          "name": "浙江东方",
-          "date": "2026-12-08",
-          "pct_chg": -7.77,
-          "vol_ratio5": 1.32,
-          "close_pos": 0.31
+          "code": "603919",
+          "name": "金徽酒",
+          "date": "2026-12-09",
+          "pct_chg": -4.44,
+          "vol_ratio5": 1.29,
+          "close_pos": 0.29
         },
         {
-          "code": "003005",
-          "name": "竞业达",
-          "date": "2026-12-08",
-          "pct_chg": -3.71,
-          "vol_ratio5": 2.7,
-          "close_pos": 0.25
+          "code": "603893",
+          "name": "瑞芯微",
+          "date": "2026-12-09",
+          "pct_chg": -9.07,
+          "vol_ratio5": 1.35,
+          "close_pos": 0.09
         },
         {
-          "code": "002925",
-          "name": "盈趣科技",
-          "date": "2026-12-08",
-          "pct_chg": -5.24,
-          "vol_ratio5": 1.43,
-          "close_pos": 0.28
+          "code": "603803",
+          "name": "瑞斯康达",
+          "date": "2026-12-09",
+          "pct_chg": -3.22,
+          "vol_ratio5": 1.85,
+          "close_pos": 0.71
         },
         {
-          "code": "002774",
-          "name": "快意电梯",
-          "date": "2026-12-08",
-          "pct_chg": -9.49,
-          "vol_ratio5": 1.45,
-          "close_pos": 0.12
+          "code": "603696",
+          "name": "安记食品",
+          "date": "2026-12-09",
+          "pct_chg": -4.51,
+          "vol_ratio5": 1.27,
+          "close_pos": 0.13
         },
         {
-          "code": "002767",
-          "name": "先锋电子",
-          "date": "2026-12-08",
-          "pct_chg": -6.64,
-          "vol_ratio5": 1.51,
-          "close_pos": 0.63
+          "code": "603610",
+          "name": "麒盛科技",
+          "date": "2026-12-09",
+          "pct_chg": -4.6,
+          "vol_ratio5": 1.47,
+          "close_pos": 0.5
+        },
+        {
+          "code": "603259",
+          "name": "药明康德",
+          "date": "2026-12-09",
+          "pct_chg": -4.01,
+          "vol_ratio5": 1.72,
+          "close_pos": 0.48
+        },
+        {
+          "code": "603236",
+          "name": "移远通信",
+          "date": "2026-12-09",
+          "pct_chg": -7.98,
+          "vol_ratio5": 1.38,
+          "close_pos": 0.21
         }
       ]
     },
     "缩量回调": {
-      "sample_count": 107058,
+      "sample_count": 106737,
       "avg_next_return_pct": -0.049,
-      "win_rate_pct": 46.36,
+      "win_rate_pct": 46.38,
       "avg_win_pct": 1.95,
-      "avg_loss_pct": -1.778,
+      "avg_loss_pct": -1.779,
       "recent_samples": [
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-09",
+          "pct_chg": -1.76,
+          "vol_ratio5": 0.57,
+          "close_pos": 0.45
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-09",
+          "pct_chg": -1.65,
+          "vol_ratio5": 0.73,
+          "close_pos": 0.5
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-09",
+          "pct_chg": -1.28,
+          "vol_ratio5": 0.58,
+          "close_pos": 0.44
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-09",
+          "pct_chg": -0.09,
+          "vol_ratio5": 0.67,
+          "close_pos": 0.83
+        },
+        {
+          "code": "605589",
+          "name": "圣泉集团",
+          "date": "2026-12-09",
+          "pct_chg": -1.09,
+          "vol_ratio5": 0.53,
+          "close_pos": 0.43
+        },
         {
           "code": "605507",
           "name": "国邦医药",
-          "date": "2026-12-08",
-          "pct_chg": -0.59,
-          "vol_ratio5": 0.6,
+          "date": "2026-12-09",
+          "pct_chg": -1.26,
+          "vol_ratio5": 0.51,
           "close_pos": 0.37
         },
         {
-          "code": "605378",
-          "name": "野马电池",
-          "date": "2026-12-08",
-          "pct_chg": -1.24,
+          "code": "605499",
+          "name": "东鹏饮料",
+          "date": "2026-12-09",
+          "pct_chg": -0.73,
           "vol_ratio5": 0.63,
-          "close_pos": 0.77
+          "close_pos": 0.48
         },
         {
-          "code": "605255",
-          "name": "天普股份",
-          "date": "2026-12-08",
-          "pct_chg": -0.9,
+          "code": "605488",
+          "name": "福莱新材",
+          "date": "2026-12-09",
+          "pct_chg": -1.08,
+          "vol_ratio5": 0.68,
+          "close_pos": 0.61
+        },
+        {
+          "code": "605399",
+          "name": "晨光新材",
+          "date": "2026-12-09",
+          "pct_chg": -0.11,
           "vol_ratio5": 0.79,
-          "close_pos": 0.79
+          "close_pos": 0.61
         },
         {
-          "code": "603706",
-          "name": "东方环宇",
-          "date": "2026-12-08",
-          "pct_chg": -0.4,
-          "vol_ratio5": 0.75,
-          "close_pos": 0.9
-        },
-        {
-          "code": "603530",
-          "name": "神马电力",
-          "date": "2026-12-08",
-          "pct_chg": -0.03,
-          "vol_ratio5": 0.7,
-          "close_pos": 0.56
-        },
-        {
-          "code": "600895",
-          "name": "张江高科",
-          "date": "2026-12-08",
-          "pct_chg": -0.99,
-          "vol_ratio5": 0.77,
-          "close_pos": 0.85
-        },
-        {
-          "code": "600377",
-          "name": "宁沪高速",
-          "date": "2026-12-08",
-          "pct_chg": -0.35,
-          "vol_ratio5": 0.74,
-          "close_pos": 0.42
-        },
-        {
-          "code": "002920",
-          "name": "德赛西威",
-          "date": "2026-12-08",
-          "pct_chg": -0.55,
-          "vol_ratio5": 0.74,
-          "close_pos": 0.41
-        },
-        {
-          "code": "002771",
-          "name": "真视通",
-          "date": "2026-12-08",
-          "pct_chg": -3.64,
-          "vol_ratio5": 0.71,
-          "close_pos": 0.68
-        },
-        {
-          "code": "002594",
-          "name": "比亚迪",
-          "date": "2026-12-08",
-          "pct_chg": -1.01,
-          "vol_ratio5": 0.67,
-          "close_pos": 0.63
+          "code": "605376",
+          "name": "博迁新材",
+          "date": "2026-12-09",
+          "pct_chg": -1.83,
+          "vol_ratio5": 0.62,
+          "close_pos": 0.37
         }
       ]
     },
     "放量滞涨": {
-      "sample_count": 25202,
-      "avg_next_return_pct": 0.258,
-      "win_rate_pct": 47.27,
-      "avg_win_pct": 2.76,
-      "avg_loss_pct": -1.986,
+      "sample_count": 25295,
+      "avg_next_return_pct": 0.252,
+      "win_rate_pct": 47.23,
+      "avg_win_pct": 2.761,
+      "avg_loss_pct": -1.993,
       "recent_samples": [
+        {
+          "code": "601669",
+          "name": "中国电建",
+          "date": "2026-12-09",
+          "pct_chg": 0.91,
+          "vol_ratio5": 1.4,
+          "close_pos": 0.83
+        },
+        {
+          "code": "600016",
+          "name": "民生银行",
+          "date": "2026-12-09",
+          "pct_chg": 0.88,
+          "vol_ratio5": 1.33,
+          "close_pos": 0.83
+        },
+        {
+          "code": "002849",
+          "name": "威星智能",
+          "date": "2026-12-09",
+          "pct_chg": 0.77,
+          "vol_ratio5": 1.5,
+          "close_pos": 0.75
+        },
         {
           "code": "603699",
           "name": "纽威股份",
@@ -329,297 +353,273 @@
           "pct_chg": 0.75,
           "vol_ratio5": 1.38,
           "close_pos": 0.78
-        },
-        {
-          "code": "600350",
-          "name": "山东高速",
-          "date": "2026-12-02",
-          "pct_chg": -0.55,
-          "vol_ratio5": 1.4,
-          "close_pos": 0.75
-        },
-        {
-          "code": "600197",
-          "name": "伊力特",
-          "date": "2026-12-02",
-          "pct_chg": 0.69,
-          "vol_ratio5": 1.35,
-          "close_pos": 0.75
-        },
-        {
-          "code": "601699",
-          "name": "潞安环能",
-          "date": "2026-12-01",
-          "pct_chg": 0.86,
-          "vol_ratio5": 1.39,
-          "close_pos": 0.85
         }
       ]
     },
     "低位放量": {
-      "sample_count": 118404,
+      "sample_count": 118431,
       "avg_next_return_pct": 0.172,
       "win_rate_pct": 51.41,
-      "avg_win_pct": 2.54,
+      "avg_win_pct": 2.541,
       "avg_loss_pct": -2.335,
       "recent_samples": [
         {
-          "code": "605117",
-          "name": "德业股份",
-          "date": "2026-12-08",
-          "pct_chg": -9.81,
-          "vol_ratio5": 2.22,
-          "close_pos": 0.01
+          "code": "605599",
+          "name": "菜百股份",
+          "date": "2026-12-09",
+          "pct_chg": -3.23,
+          "vol_ratio5": 1.25,
+          "close_pos": 0.0
+        },
+        {
+          "code": "605555",
+          "name": "德昌股份",
+          "date": "2026-12-09",
+          "pct_chg": -0.09,
+          "vol_ratio5": 1.29,
+          "close_pos": 0.18
+        },
+        {
+          "code": "605188",
+          "name": "国光连锁",
+          "date": "2026-12-09",
+          "pct_chg": -4.33,
+          "vol_ratio5": 1.22,
+          "close_pos": 0.15
+        },
+        {
+          "code": "605122",
+          "name": "四方新材",
+          "date": "2026-12-09",
+          "pct_chg": 3.67,
+          "vol_ratio5": 1.87,
+          "close_pos": 0.21
+        },
+        {
+          "code": "605108",
+          "name": "同庆楼",
+          "date": "2026-12-09",
+          "pct_chg": 0.35,
+          "vol_ratio5": 1.72,
+          "close_pos": 0.07
         },
         {
           "code": "603967",
           "name": "中创物流",
-          "date": "2026-12-08",
-          "pct_chg": -0.16,
-          "vol_ratio5": 1.54,
-          "close_pos": 0.18
+          "date": "2026-12-09",
+          "pct_chg": -2.82,
+          "vol_ratio5": 1.43,
+          "close_pos": 0.08
         },
         {
-          "code": "603708",
-          "name": "家家悦",
-          "date": "2026-12-08",
-          "pct_chg": 4.16,
-          "vol_ratio5": 1.46,
-          "close_pos": 0.04
+          "code": "603897",
+          "name": "长城科技",
+          "date": "2026-12-09",
+          "pct_chg": -0.71,
+          "vol_ratio5": 1.98,
+          "close_pos": 0.24
         },
         {
-          "code": "603565",
-          "name": "中谷物流",
-          "date": "2026-12-08",
-          "pct_chg": -1.59,
-          "vol_ratio5": 1.28,
+          "code": "603893",
+          "name": "瑞芯微",
+          "date": "2026-12-09",
+          "pct_chg": -9.07,
+          "vol_ratio5": 1.35,
           "close_pos": 0.09
         },
         {
-          "code": "603030",
-          "name": "全筑股份",
-          "date": "2026-12-08",
-          "pct_chg": -9.19,
-          "vol_ratio5": 1.76,
-          "close_pos": 0.1
+          "code": "603858",
+          "name": "步长制药",
+          "date": "2026-12-09",
+          "pct_chg": -1.14,
+          "vol_ratio5": 1.25,
+          "close_pos": 0.0
         },
         {
-          "code": "601965",
-          "name": "中国汽研",
-          "date": "2026-12-08",
-          "pct_chg": -3.99,
-          "vol_ratio5": 1.94,
-          "close_pos": 0.19
-        },
-        {
-          "code": "601818",
-          "name": "光大银行",
-          "date": "2026-12-08",
-          "pct_chg": 0.0,
+          "code": "603819",
+          "name": "神力股份",
+          "date": "2026-12-09",
+          "pct_chg": -1.5,
           "vol_ratio5": 1.35,
-          "close_pos": 0.17
-        },
-        {
-          "code": "601328",
-          "name": "交通银行",
-          "date": "2026-12-08",
-          "pct_chg": -2.45,
-          "vol_ratio5": 1.31,
-          "close_pos": 0.25
-        },
-        {
-          "code": "601098",
-          "name": "中南传媒",
-          "date": "2026-12-08",
-          "pct_chg": -2.08,
-          "vol_ratio5": 1.62,
           "close_pos": 0.13
-        },
-        {
-          "code": "601077",
-          "name": "渝农商行",
-          "date": "2026-12-08",
-          "pct_chg": -0.56,
-          "vol_ratio5": 1.21,
-          "close_pos": 0.06
         }
       ]
     },
     "上影线长": {
-      "sample_count": 800069,
-      "avg_next_return_pct": -0.004,
+      "sample_count": 800322,
+      "avg_next_return_pct": -0.005,
       "win_rate_pct": 47.8,
       "avg_win_pct": 2.122,
       "avg_loss_pct": -1.951,
       "recent_samples": [
         {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-09",
-          "pct_chg": -1.8,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-09",
-          "pct_chg": 4.19,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "605507",
-          "name": "国邦医药",
-          "date": "2026-12-08",
-          "pct_chg": -0.59,
-          "vol_ratio5": 0.6,
-          "close_pos": 0.37
-        },
-        {
-          "code": "605337",
-          "name": "李子园",
-          "date": "2026-12-08",
-          "pct_chg": 3.79,
-          "vol_ratio5": 1.45,
+          "pct_chg": 4.23,
+          "vol_ratio5": 1.76,
           "close_pos": 0.64
         },
         {
-          "code": "605058",
-          "name": "澳弘电子",
-          "date": "2026-12-08",
-          "pct_chg": 2.45,
-          "vol_ratio5": 0.76,
-          "close_pos": 0.58
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-09",
+          "pct_chg": -1.85,
+          "vol_ratio5": 0.43,
+          "close_pos": 0.31
         },
         {
-          "code": "603991",
-          "name": "领先股份",
-          "date": "2026-12-08",
-          "pct_chg": 0.19,
-          "vol_ratio5": 1.27,
-          "close_pos": 0.52
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-09",
+          "pct_chg": 0.09,
+          "vol_ratio5": 0.78,
+          "close_pos": 0.63
         },
         {
-          "code": "603983",
-          "name": "丸美生物",
-          "date": "2026-12-08",
-          "pct_chg": 5.37,
-          "vol_ratio5": 2.25,
+          "code": "605589",
+          "name": "圣泉集团",
+          "date": "2026-12-09",
+          "pct_chg": -1.09,
+          "vol_ratio5": 0.53,
           "close_pos": 0.43
         },
         {
-          "code": "603979",
-          "name": "金诚信",
-          "date": "2026-12-08",
-          "pct_chg": 4.14,
-          "vol_ratio5": 1.41,
-          "close_pos": 0.64
+          "code": "605580",
+          "name": "恒盛能源",
+          "date": "2026-12-09",
+          "pct_chg": -0.84,
+          "vol_ratio5": 0.48,
+          "close_pos": 0.35
         },
         {
-          "code": "603967",
-          "name": "中创物流",
-          "date": "2026-12-08",
-          "pct_chg": -0.16,
-          "vol_ratio5": 1.54,
+          "code": "605588",
+          "name": "冠石科技",
+          "date": "2026-12-09",
+          "pct_chg": 0.5,
+          "vol_ratio5": 0.76,
+          "close_pos": 0.29
+        },
+        {
+          "code": "605577",
+          "name": "龙版传媒",
+          "date": "2026-12-09",
+          "pct_chg": -6.04,
+          "vol_ratio5": 0.9,
+          "close_pos": 0.21
+        },
+        {
+          "code": "605555",
+          "name": "德昌股份",
+          "date": "2026-12-09",
+          "pct_chg": -0.09,
+          "vol_ratio5": 1.29,
           "close_pos": 0.18
         },
         {
-          "code": "603960",
-          "name": "克来机电",
-          "date": "2026-12-08",
-          "pct_chg": 3.81,
-          "vol_ratio5": 0.88,
-          "close_pos": 0.64
+          "code": "605499",
+          "name": "东鹏饮料",
+          "date": "2026-12-09",
+          "pct_chg": -0.73,
+          "vol_ratio5": 0.63,
+          "close_pos": 0.48
+        },
+        {
+          "code": "605500",
+          "name": "森林包装",
+          "date": "2026-12-09",
+          "pct_chg": -1.99,
+          "vol_ratio5": 0.71,
+          "close_pos": 0.11
         }
       ]
     },
     "下影线长": {
-      "sample_count": 675769,
-      "avg_next_return_pct": -0.042,
-      "win_rate_pct": 45.75,
+      "sample_count": 676352,
+      "avg_next_return_pct": -0.043,
+      "win_rate_pct": 45.73,
       "avg_win_pct": 2.039,
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-09",
-          "pct_chg": -1.49,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-09",
-          "pct_chg": -1.94,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
+          "pct_chg": -1.76,
+          "vol_ratio5": 0.57,
+          "close_pos": 0.45
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-09",
+          "pct_chg": -1.65,
+          "vol_ratio5": 0.73,
+          "close_pos": 0.5
         },
         {
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-09",
-          "pct_chg": -1.25,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
+          "pct_chg": -1.28,
+          "vol_ratio5": 0.58,
+          "close_pos": 0.44
         },
         {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-08",
-          "pct_chg": 1.96,
-          "vol_ratio5": 0.86,
-          "close_pos": 0.76
+          "code": "605589",
+          "name": "圣泉集团",
+          "date": "2026-12-09",
+          "pct_chg": -1.09,
+          "vol_ratio5": 0.53,
+          "close_pos": 0.43
         },
         {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-08",
-          "pct_chg": 2.22,
-          "vol_ratio5": 1.03,
-          "close_pos": 0.9
+          "code": "605507",
+          "name": "国邦医药",
+          "date": "2026-12-09",
+          "pct_chg": -1.26,
+          "vol_ratio5": 0.51,
+          "close_pos": 0.37
         },
         {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-08",
-          "pct_chg": -0.4,
-          "vol_ratio5": 0.83,
-          "close_pos": 0.36
+          "code": "605499",
+          "name": "东鹏饮料",
+          "date": "2026-12-09",
+          "pct_chg": -0.73,
+          "vol_ratio5": 0.63,
+          "close_pos": 0.48
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-08",
-          "pct_chg": 1.6,
-          "vol_ratio5": 0.81,
-          "close_pos": 0.77
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-08",
-          "pct_chg": 1.7,
+          "code": "605488",
+          "name": "福莱新材",
+          "date": "2026-12-09",
+          "pct_chg": -1.08,
           "vol_ratio5": 0.68,
-          "close_pos": 0.76
+          "close_pos": 0.61
         },
         {
-          "code": "605599",
-          "name": "菜百股份",
-          "date": "2026-12-08",
-          "pct_chg": 3.85,
-          "vol_ratio5": 1.27,
-          "close_pos": 0.93
+          "code": "605399",
+          "name": "晨光新材",
+          "date": "2026-12-09",
+          "pct_chg": -0.11,
+          "vol_ratio5": 0.79,
+          "close_pos": 0.61
         },
         {
-          "code": "605588",
-          "name": "冠石科技",
-          "date": "2026-12-08",
-          "pct_chg": 2.06,
-          "vol_ratio5": 0.52,
-          "close_pos": 0.79
+          "code": "605376",
+          "name": "博迁新材",
+          "date": "2026-12-09",
+          "pct_chg": -1.83,
+          "vol_ratio5": 0.62,
+          "close_pos": 0.37
+        },
+        {
+          "code": "605388",
+          "name": "均瑶健康",
+          "date": "2026-12-09",
+          "pct_chg": -4.07,
+          "vol_ratio5": 2.66,
+          "close_pos": 0.4
         }
       ]
     }
