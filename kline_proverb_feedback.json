@@ -1,11 +1,11 @@
 {
   "rules": {
     "长阳放量": {
-      "sample_count": 123597,
-      "avg_next_return_pct": 0.3,
+      "sample_count": 123552,
+      "avg_next_return_pct": 0.299,
       "win_rate_pct": 46.78,
-      "avg_win_pct": 3.601,
-      "avg_loss_pct": -2.603,
+      "avg_win_pct": 3.6,
+      "avg_loss_pct": -2.602,
       "recent_samples": [
         {
           "code": "605599",
@@ -90,10 +90,10 @@
       ]
     },
     "长阴放量": {
-      "sample_count": 52912,
-      "avg_next_return_pct": -0.097,
+      "sample_count": 52887,
+      "avg_next_return_pct": -0.098,
       "win_rate_pct": 49.9,
-      "avg_win_pct": 2.701,
+      "avg_win_pct": 2.7,
       "avg_loss_pct": -2.884,
       "recent_samples": [
         {
@@ -179,10 +179,10 @@
       ]
     },
     "缩量回调": {
-      "sample_count": 107091,
+      "sample_count": 107058,
       "avg_next_return_pct": -0.049,
       "win_rate_pct": 46.36,
-      "avg_win_pct": 1.951,
+      "avg_win_pct": 1.95,
       "avg_loss_pct": -1.778,
       "recent_samples": [
         {
@@ -268,10 +268,10 @@
       ]
     },
     "放量滞涨": {
-      "sample_count": 25210,
+      "sample_count": 25202,
       "avg_next_return_pct": 0.258,
-      "win_rate_pct": 47.28,
-      "avg_win_pct": 2.761,
+      "win_rate_pct": 47.27,
+      "avg_win_pct": 2.76,
       "avg_loss_pct": -1.986,
       "recent_samples": [
         {
@@ -357,10 +357,10 @@
       ]
     },
     "低位放量": {
-      "sample_count": 118449,
+      "sample_count": 118404,
       "avg_next_return_pct": 0.172,
       "win_rate_pct": 51.41,
-      "avg_win_pct": 2.541,
+      "avg_win_pct": 2.54,
       "avg_loss_pct": -2.335,
       "recent_samples": [
         {
@@ -446,7 +446,7 @@
       ]
     },
     "上影线长": {
-      "sample_count": 800334,
+      "sample_count": 800069,
       "avg_next_return_pct": -0.004,
       "win_rate_pct": 47.8,
       "avg_win_pct": 2.122,
@@ -535,10 +535,10 @@
       ]
     },
     "下影线长": {
-      "sample_count": 675989,
+      "sample_count": 675769,
       "avg_next_return_pct": -0.042,
       "win_rate_pct": 45.75,
-      "avg_win_pct": 2.04,
+      "avg_win_pct": 2.039,
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
@@ -546,22 +546,6 @@
           "name": "华工科技",
           "date": "2026-12-09",
           "pct_chg": 1.7,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-09",
-          "pct_chg": 1.6,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-09",
-          "pct_chg": 1.96,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -574,10 +558,26 @@
           "close_pos": 0.0
         },
         {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-09",
+          "pct_chg": 1.96,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-09",
           "pct_chg": -0.4,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-09",
+          "pct_chg": 1.6,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
