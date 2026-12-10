@@ -453,10 +453,26 @@
       "avg_loss_pct": -1.951,
       "recent_samples": [
         {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-10",
+          "pct_chg": 0.46,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-10",
+          "pct_chg": 1.77,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-10",
-          "pct_chg": -1.44,
+          "pct_chg": -1.25,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -515,22 +531,6 @@
           "pct_chg": -6.04,
           "vol_ratio5": 0.9,
           "close_pos": 0.21
-        },
-        {
-          "code": "605555",
-          "name": "德昌股份",
-          "date": "2026-12-09",
-          "pct_chg": -0.09,
-          "vol_ratio5": 1.29,
-          "close_pos": 0.18
-        },
-        {
-          "code": "605499",
-          "name": "东鹏饮料",
-          "date": "2026-12-09",
-          "pct_chg": -0.73,
-          "vol_ratio5": 0.63,
-          "close_pos": 0.48
         }
       ]
     },
@@ -542,18 +542,10 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-10",
-          "pct_chg": 3.42,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-10",
-          "pct_chg": 1.06,
+          "pct_chg": 0.46,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +553,15 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-10",
-          "pct_chg": 2.8,
+          "pct_chg": 1.77,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-10",
+          "pct_chg": 3.13,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -569,7 +569,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-10",
-          "pct_chg": -1.44,
+          "pct_chg": -1.25,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
