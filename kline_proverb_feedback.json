@@ -1,7 +1,7 @@
 {
   "rules": {
     "长阳放量": {
-      "sample_count": 123751,
+      "sample_count": 123752,
       "avg_next_return_pct": 0.297,
       "win_rate_pct": 46.72,
       "avg_win_pct": 3.601,
@@ -179,7 +179,7 @@
       ]
     },
     "缩量回调": {
-      "sample_count": 106737,
+      "sample_count": 106741,
       "avg_next_return_pct": -0.049,
       "win_rate_pct": 46.38,
       "avg_win_pct": 1.95,
@@ -446,7 +446,7 @@
       ]
     },
     "上影线长": {
-      "sample_count": 800322,
+      "sample_count": 800325,
       "avg_next_return_pct": -0.005,
       "win_rate_pct": 47.8,
       "avg_win_pct": 2.122,
@@ -535,7 +535,7 @@
       ]
     },
     "下影线长": {
-      "sample_count": 676352,
+      "sample_count": 676355,
       "avg_next_return_pct": -0.043,
       "win_rate_pct": 45.73,
       "avg_win_pct": 2.039,
