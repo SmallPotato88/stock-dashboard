@@ -453,18 +453,10 @@
       "avg_loss_pct": -1.951,
       "recent_samples": [
         {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-10",
-          "pct_chg": 0.97,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-10",
-          "pct_chg": 1.09,
+          "pct_chg": 1.1,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,15 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-10",
-          "pct_chg": -1.62,
+          "pct_chg": -1.99,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-10",
+          "pct_chg": 0.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,15 +545,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-10",
-          "pct_chg": -0.7,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-10",
-          "pct_chg": 1.24,
+          "pct_chg": -0.62,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +553,23 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-10",
-          "pct_chg": 0.13,
+          "pct_chg": 0.17,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-10",
+          "pct_chg": 0.88,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-10",
+          "pct_chg": 0.42,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": -0.73,
           "vol_ratio5": 0.63,
           "close_pos": 0.48
-        },
-        {
-          "code": "605488",
-          "name": "福莱新材",
-          "date": "2026-12-09",
-          "pct_chg": -1.08,
-          "vol_ratio5": 0.68,
-          "close_pos": 0.61
         }
       ]
     }
