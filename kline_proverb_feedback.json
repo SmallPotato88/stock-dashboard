@@ -456,7 +456,15 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-10",
-          "pct_chg": -1.07,
+          "pct_chg": -1.48,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-10",
+          "pct_chg": 1.58,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -523,14 +531,6 @@
           "pct_chg": -0.09,
           "vol_ratio5": 1.29,
           "close_pos": 0.18
-        },
-        {
-          "code": "605499",
-          "name": "东鹏饮料",
-          "date": "2026-12-09",
-          "pct_chg": -0.73,
-          "vol_ratio5": 0.63,
-          "close_pos": 0.48
         }
       ]
     },
@@ -542,18 +542,10 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-10",
-          "pct_chg": 0.96,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-10",
-          "pct_chg": 3.67,
+          "pct_chg": 3.23,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +553,15 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-10",
-          "pct_chg": -1.07,
+          "pct_chg": -1.48,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-10",
+          "pct_chg": 0.82,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -569,7 +569,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-10",
-          "pct_chg": 2.28,
+          "pct_chg": 1.58,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
