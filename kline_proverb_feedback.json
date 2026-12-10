@@ -550,18 +550,18 @@
           "close_pos": 0.0
         },
         {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-12-10",
-          "pct_chg": -1.07,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-10",
           "pct_chg": 3.67,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-10",
+          "pct_chg": -1.07,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
