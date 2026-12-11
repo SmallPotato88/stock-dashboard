@@ -453,18 +453,10 @@
       "avg_loss_pct": -1.951,
       "recent_samples": [
         {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-11",
-          "pct_chg": -4.91,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-11",
-          "pct_chg": -2.21,
+          "pct_chg": -1.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,15 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-11",
-          "pct_chg": -4.69,
+          "pct_chg": -3.96,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-11",
+          "pct_chg": -4.43,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -542,18 +542,26 @@
       "avg_loss_pct": -1.798,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
+          "code": "002460",
+          "name": "赣锋锂业",
           "date": "2026-12-11",
-          "pct_chg": -2.41,
+          "pct_chg": -1.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002460",
-          "name": "赣锋锂业",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-12-11",
-          "pct_chg": -2.21,
+          "pct_chg": -2.06,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-11",
+          "pct_chg": -3.96,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +569,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-11",
-          "pct_chg": 1.23,
+          "pct_chg": 0.85,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -569,7 +577,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-11",
-          "pct_chg": -3.05,
+          "pct_chg": -2.86,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": 2.26,
           "vol_ratio5": 0.87,
           "close_pos": 0.79
-        },
-        {
-          "code": "605507",
-          "name": "国邦医药",
-          "date": "2026-12-10",
-          "pct_chg": -0.12,
-          "vol_ratio5": 0.85,
-          "close_pos": 0.66
         }
       ]
     }
