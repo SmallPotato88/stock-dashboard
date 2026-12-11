@@ -545,47 +545,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-11",
-          "pct_chg": -1.4,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-11",
-          "pct_chg": -0.6,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-11",
-          "pct_chg": -0.71,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-11",
-          "pct_chg": -2.77,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-11",
-          "pct_chg": -3.58,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-11",
-          "pct_chg": 1.77,
+          "pct_chg": -1.64,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -593,7 +553,31 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-11",
-          "pct_chg": -1.59,
+          "pct_chg": -1.38,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-11",
+          "pct_chg": -0.63,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-11",
+          "pct_chg": -0.59,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-11",
+          "pct_chg": -3.13,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +604,22 @@
           "pct_chg": -1.21,
           "vol_ratio5": 1.26,
           "close_pos": 0.5
+        },
+        {
+          "code": "605598",
+          "name": "上海港湾",
+          "date": "2026-12-10",
+          "pct_chg": 0.51,
+          "vol_ratio5": 0.61,
+          "close_pos": 0.55
+        },
+        {
+          "code": "605588",
+          "name": "冠石科技",
+          "date": "2026-12-10",
+          "pct_chg": 2.23,
+          "vol_ratio5": 1.18,
+          "close_pos": 0.43
         }
       ]
     }
