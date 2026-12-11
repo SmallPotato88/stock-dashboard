@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:56:37",
+  "generated_at": "2026-12-11T14:01:40",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-10",
     "latest_indicator_date": "2026-12-10",
     "latest_signal_trade_date": "2026-12-10",
-    "dashboard_generated_at": "2026-12-11T13:51:42",
+    "dashboard_generated_at": "2026-12-11T13:56:39",
     "dashboard_trade_date": "2026-12-10",
     "dashboard_data_date": "2026-12-10",
-    "realtime_snapshot_generated_at": "2026-12-11T13:51:51",
+    "realtime_snapshot_generated_at": "2026-12-11T13:56:45",
     "stock_detail_count": 108,
     "watchlist_count": 9,
     "main_non_st": 3118,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-11T13:53:40",
+      "latest_fetched_at": "2026-12-11T13:58:35",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 114,
-      "bytes_sampled": 463
+      "latency_ms": 129,
+      "bytes_sampled": 464
     },
     "eastmoney_push2": {
-      "ok": true,
-      "status": 200,
-      "latency_ms": 229,
-      "bytes_sampled": 127
+      "ok": false,
+      "status": null,
+      "latency_ms": 150,
+      "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 275,
+      "latency_ms": 262,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 3624,
+      "latency_ms": 5493,
       "bytes_sampled": 512
     }
   },
@@ -118,13 +118,13 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 3624,
+      "latency_ms": 5493,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "4cf9ca253b408d63ea8953565dcfc1fd8e003826",
+      "head": "655521b0bd7d40d4e2edf3b2c879b9c6536195d6",
       "error": ""
     },
     "gitee_repo_head": {
@@ -170,6 +170,11 @@
       "level": "P2",
       "item": "部分数据源入库新鲜度偏弱",
       "detail": "baidu_kline_fallback,eastmoney_risk_datacenter,eastmoney_news_cninfo,eastmoney_moneyflow,research_eps,market_signal_news"
+    },
+    {
+      "level": "P2",
+      "item": "部分外部源探针失败",
+      "detail": "eastmoney_push2"
     }
   ]
 }
