@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:31:24",
+  "generated_at": "2026-12-11T09:41:24",
   "data_date": "2026-12-10",
   "scale": {
     "total_securities": 5931,
@@ -183,11 +183,11 @@
       "无数据": 0
     },
     "turnover_distribution": {
-      ">10%": 134,
-      "5-10%": 260,
-      "3-5%": 329,
-      "1-3%": 1343,
-      "<1%": 986,
+      ">10%": 138,
+      "5-10%": 255,
+      "3-5%": 331,
+      "1-3%": 1333,
+      "<1%": 995,
       "无数据": 0
     },
     "trend_stage": {
@@ -237,147 +237,147 @@
   },
   "top_industries": [
     {
-      "name": "C 制造业",
-      "count": 972
-    },
-    {
       "name": "汽车零部件",
-      "count": 98
-    },
-    {
-      "name": "I 信息技术",
-      "count": 77
-    },
-    {
-      "name": "F 批发零售",
-      "count": 61
+      "count": 160
     },
     {
       "name": "电力",
-      "count": 58
+      "count": 100
     },
     {
       "name": "化学制品",
-      "count": 56
-    },
-    {
-      "name": "D 水电煤气",
-      "count": 55
+      "count": 95
     },
     {
       "name": "专用设备",
-      "count": 51
-    },
-    {
-      "name": "房地产开发",
-      "count": 42
+      "count": 94
     },
     {
       "name": "通用设备",
-      "count": 40
+      "count": 83
     },
     {
       "name": "电网设备",
-      "count": 39
-    },
-    {
-      "name": "K 房地产",
-      "count": 36
-    },
-    {
-      "name": "一般零售",
-      "count": 34
-    },
-    {
-      "name": "J 金融业",
-      "count": 33
-    },
-    {
-      "name": "银行Ⅱ",
-      "count": 33
-    },
-    {
-      "name": "G 运输仓储",
-      "count": 32
-    },
-    {
-      "name": "证券Ⅱ",
-      "count": 32
+      "count": 77
     },
     {
       "name": "化学制药",
-      "count": 31
+      "count": 72
     },
     {
-      "name": "E 建筑业",
-      "count": 30
+      "name": "房地产开发",
+      "count": 70
+    },
+    {
+      "name": "C 制造业",
+      "count": 62
+    },
+    {
+      "name": "一般零售",
+      "count": 56
     },
     {
       "name": "工业金属",
-      "count": 30
-    },
-    {
-      "name": "L 商务服务",
-      "count": 29
-    },
-    {
-      "name": "环境治理",
-      "count": 29
-    },
-    {
-      "name": "家居用品",
-      "count": 29
+      "count": 50
     },
     {
       "name": "化学原料",
-      "count": 28
+      "count": 48
     },
     {
-      "name": "中药Ⅱ",
-      "count": 28
-    },
-    {
-      "name": "航运港口",
-      "count": 26
-    },
-    {
-      "name": "B 采矿业",
-      "count": 25
-    },
-    {
-      "name": "物流",
-      "count": 23
-    },
-    {
-      "name": "铁路公路",
-      "count": 22
+      "name": "证券Ⅱ",
+      "count": 47
     },
     {
       "name": "农化制品",
-      "count": 22
+      "count": 47
+    },
+    {
+      "name": "环境治理",
+      "count": 46
+    },
+    {
+      "name": "家居用品",
+      "count": 46
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "count": 45
+    },
+    {
+      "name": "中药Ⅱ",
+      "count": 45
+    },
+    {
+      "name": "银行Ⅱ",
+      "count": 42
+    },
+    {
+      "name": "光学光电子",
+      "count": 41
+    },
+    {
+      "name": "消费电子",
+      "count": 39
+    },
+    {
+      "name": "服装家纺",
+      "count": 39
+    },
+    {
+      "name": "元件",
+      "count": 36
+    },
+    {
+      "name": "物流",
+      "count": 36
+    },
+    {
+      "name": "通信设备",
+      "count": 34
+    },
+    {
+      "name": "航运港口",
+      "count": 34
+    },
+    {
+      "name": "半导体",
+      "count": 33
+    },
+    {
+      "name": "软件开发",
+      "count": 32
+    },
+    {
+      "name": "电池",
+      "count": 29
+    },
+    {
+      "name": "铁路公路",
+      "count": 29
     }
   ],
   "industry_heatmap": {
     "hot": [
       {
-        "industry": "H 住宿餐饮",
-        "count": 3,
-        "avg_pct_chg": 7.01,
+        "industry": "旅游及景区",
+        "count": 23,
+        "avg_pct_chg": 5.76,
         "up_ratio": 100.0,
-        "above_ma20_ratio": 100.0,
-        "breakout_20d_ratio": 33.3,
-        "amount_total_yi": 11.22,
-        "heat_score": 96.0
+        "above_ma20_ratio": 95.7,
+        "breakout_20d_ratio": 26.1,
+        "amount_total_yi": 60.53,
+        "heat_score": 90.86
       },
       {
-        "industry": "旅游及景区",
-        "count": 11,
-        "avg_pct_chg": 5.5,
+        "industry": "酒店餐饮",
+        "count": 7,
+        "avg_pct_chg": 5.67,
         "up_ratio": 100.0,
         "above_ma20_ratio": 100.0,
-        "breakout_20d_ratio": 18.2,
-        "amount_total_yi": 28.96,
-        "heat_score": 87.11
+        "breakout_20d_ratio": 14.3,
+        "amount_total_yi": 25.3,
+        "heat_score": 86.16
       },
       {
         "industry": "旅游零售Ⅱ",
@@ -390,87 +390,77 @@
         "heat_score": 81.0
       },
       {
-        "industry": "非白酒",
-        "count": 7,
-        "avg_pct_chg": 4.62,
+        "industry": "白酒Ⅱ",
+        "count": 19,
+        "avg_pct_chg": 4.07,
         "up_ratio": 100.0,
         "above_ma20_ratio": 100.0,
-        "breakout_20d_ratio": 14.3,
-        "amount_total_yi": 45.23,
-        "heat_score": 79.84
-      },
-      {
-        "industry": "教育",
-        "count": 3,
-        "avg_pct_chg": 2.8,
-        "up_ratio": 100.0,
-        "above_ma20_ratio": 100.0,
-        "breakout_20d_ratio": 33.3,
-        "amount_total_yi": 1.34,
-        "heat_score": 76.79
+        "breakout_20d_ratio": 15.8,
+        "amount_total_yi": 198.34,
+        "heat_score": 77.34
       },
       {
         "industry": "调味发酵品Ⅱ",
-        "count": 10,
-        "avg_pct_chg": 3.99,
+        "count": 12,
+        "avg_pct_chg": 3.89,
         "up_ratio": 100.0,
-        "above_ma20_ratio": 90.0,
-        "breakout_20d_ratio": 20.0,
-        "amount_total_yi": 38.98,
-        "heat_score": 74.97
+        "above_ma20_ratio": 83.3,
+        "breakout_20d_ratio": 25.0,
+        "amount_total_yi": 42.39,
+        "heat_score": 74.18
       },
       {
-        "industry": "白酒Ⅱ",
-        "count": 11,
-        "avg_pct_chg": 3.91,
+        "industry": "非白酒",
+        "count": 12,
+        "avg_pct_chg": 3.84,
         "up_ratio": 100.0,
         "above_ma20_ratio": 100.0,
-        "breakout_20d_ratio": 9.1,
-        "amount_total_yi": 105.76,
-        "heat_score": 73.02
+        "breakout_20d_ratio": 8.3,
+        "amount_total_yi": 55.22,
+        "heat_score": 72.22
       },
       {
-        "industry": "酒店餐饮",
-        "count": 4,
-        "avg_pct_chg": 4.66,
+        "industry": "林业Ⅱ",
+        "count": 3,
+        "avg_pct_chg": 4.13,
         "up_ratio": 100.0,
         "above_ma20_ratio": 100.0,
         "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 14.08,
-        "heat_score": 72.96
+        "amount_total_yi": 28.81,
+        "heat_score": 69.76
+      },
+      {
+        "industry": "休闲食品",
+        "count": 19,
+        "avg_pct_chg": 3.68,
+        "up_ratio": 100.0,
+        "above_ma20_ratio": 94.7,
+        "breakout_20d_ratio": 5.3,
+        "amount_total_yi": 31.79,
+        "heat_score": 67.64
+      },
+      {
+        "industry": "饮料乳品",
+        "count": 21,
+        "avg_pct_chg": 3.62,
+        "up_ratio": 95.2,
+        "above_ma20_ratio": 100.0,
+        "breakout_20d_ratio": 4.8,
+        "amount_total_yi": 70.72,
+        "heat_score": 66.71
       },
       {
         "industry": "饰品",
-        "count": 4,
-        "avg_pct_chg": 2.55,
-        "up_ratio": 100.0,
-        "above_ma20_ratio": 100.0,
-        "breakout_20d_ratio": 25.0,
-        "amount_total_yi": 4.31,
-        "heat_score": 72.81
-      },
-      {
-        "industry": "食品加工",
         "count": 10,
-        "avg_pct_chg": 4.69,
-        "up_ratio": 100.0,
-        "above_ma20_ratio": 90.0,
-        "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 17.35,
-        "heat_score": 69.11
+        "avg_pct_chg": 2.39,
+        "up_ratio": 90.0,
+        "above_ma20_ratio": 100.0,
+        "breakout_20d_ratio": 20.0,
+        "amount_total_yi": 20.52,
+        "heat_score": 64.32
       }
     ],
     "cold": [
-      {
-        "industry": "通信服务",
-        "count": 8,
-        "avg_pct_chg": -0.37,
-        "up_ratio": 25.0,
-        "above_ma20_ratio": 50.0,
-        "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 39.77,
-        "heat_score": -14.72
-      },
       {
         "industry": "焦炭Ⅱ",
         "count": 6,
@@ -482,87 +472,97 @@
         "heat_score": -9.85
       },
       {
-        "industry": "航空装备Ⅱ",
-        "count": 10,
-        "avg_pct_chg": -0.17,
+        "industry": "油气开采Ⅱ",
+        "count": 4,
+        "avg_pct_chg": -0.3,
         "up_ratio": 50.0,
-        "above_ma20_ratio": 30.0,
+        "above_ma20_ratio": 50.0,
         "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 25.43,
-        "heat_score": -9.03
+        "amount_total_yi": 14.56,
+        "heat_score": -1.82
       },
       {
-        "industry": "航天装备Ⅱ",
-        "count": 3,
-        "avg_pct_chg": -0.23,
-        "up_ratio": 0.0,
-        "above_ma20_ratio": 100.0,
+        "industry": "黑色家电",
+        "count": 5,
+        "avg_pct_chg": 0.41,
+        "up_ratio": 20.0,
+        "above_ma20_ratio": 80.0,
         "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 24.87,
-        "heat_score": -6.35
+        "amount_total_yi": 97.72,
+        "heat_score": -0.55
       },
       {
         "industry": "炼化及贸易",
-        "count": 10,
-        "avg_pct_chg": 0.17,
-        "up_ratio": 70.0,
-        "above_ma20_ratio": 10.0,
+        "count": 23,
+        "avg_pct_chg": 0.45,
+        "up_ratio": 69.6,
+        "above_ma20_ratio": 17.4,
         "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 64.91,
-        "heat_score": -4.98
-      },
-      {
-        "industry": "油气开采Ⅱ",
-        "count": 3,
-        "avg_pct_chg": -0.52,
-        "up_ratio": 33.3,
-        "above_ma20_ratio": 66.7,
-        "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 14.0,
-        "heat_score": -4.77
-      },
-      {
-        "industry": "乘用车",
-        "count": 5,
-        "avg_pct_chg": 0.49,
-        "up_ratio": 60.0,
-        "above_ma20_ratio": 20.0,
-        "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 21.47,
-        "heat_score": -4.05
+        "amount_total_yi": 74.27,
+        "heat_score": -0.53
       },
       {
         "industry": "燃气Ⅱ",
-        "count": 17,
-        "avg_pct_chg": 0.3,
-        "up_ratio": 64.7,
-        "above_ma20_ratio": 23.5,
+        "count": 25,
+        "avg_pct_chg": 0.51,
+        "up_ratio": 68.0,
+        "above_ma20_ratio": 24.0,
         "breakout_20d_ratio": 0.0,
-        "amount_total_yi": 16.91,
-        "heat_score": -1.44
+        "amount_total_yi": 25.03,
+        "heat_score": 1.65
+      },
+      {
+        "industry": "乘用车",
+        "count": 8,
+        "avg_pct_chg": 0.83,
+        "up_ratio": 75.0,
+        "above_ma20_ratio": 12.5,
+        "breakout_20d_ratio": 0.0,
+        "amount_total_yi": 44.2,
+        "heat_score": 2.47
+      },
+      {
+        "industry": "航空装备Ⅱ",
+        "count": 22,
+        "avg_pct_chg": 0.16,
+        "up_ratio": 68.2,
+        "above_ma20_ratio": 36.4,
+        "breakout_20d_ratio": 0.0,
+        "amount_total_yi": 55.16,
+        "heat_score": 4.58
+      },
+      {
+        "industry": "银行Ⅱ",
+        "count": 42,
+        "avg_pct_chg": 0.35,
+        "up_ratio": 66.7,
+        "above_ma20_ratio": 35.7,
+        "breakout_20d_ratio": 2.4,
+        "amount_total_yi": 323.63,
+        "heat_score": 5.89
+      },
+      {
+        "industry": "航海装备Ⅱ",
+        "count": 5,
+        "avg_pct_chg": -0.1,
+        "up_ratio": 40.0,
+        "above_ma20_ratio": 80.0,
+        "breakout_20d_ratio": 0.0,
+        "amount_total_yi": 39.34,
+        "heat_score": 6.39
       },
       {
         "industry": "电力",
-        "count": 58,
-        "avg_pct_chg": 0.51,
-        "up_ratio": 65.5,
-        "above_ma20_ratio": 25.9,
-        "breakout_20d_ratio": 1.7,
-        "amount_total_yi": 160.11,
-        "heat_score": 2.03
-      },
-      {
-        "industry": "航运港口",
-        "count": 26,
-        "avg_pct_chg": -0.05,
-        "up_ratio": 46.2,
-        "above_ma20_ratio": 57.7,
-        "breakout_20d_ratio": 7.7,
-        "amount_total_yi": 63.96,
-        "heat_score": 4.71
+        "count": 100,
+        "avg_pct_chg": 0.63,
+        "up_ratio": 72.0,
+        "above_ma20_ratio": 33.0,
+        "breakout_20d_ratio": 1.0,
+        "amount_total_yi": 223.43,
+        "heat_score": 8.47
       }
     ],
-    "total_industries_with_count_ge_2": 141
+    "total_industries_with_count_ge_2": 133
   },
   "market_temperature": {
     "date": "2026-12-10",
@@ -582,63 +582,23 @@
     "market_score": 59.70598563258055,
     "market_state": "谨慎可做",
     "reasons_json": "[\"上涨占比81.6%\", \"MA20上方60.2%\", \"MA60上方20.2%\", \"20日高附近5.5%\", \"均涨幅1.54%\", \"强/弱股772/41\"]",
-    "created_at": "2026-12-11 01:31:21"
+    "created_at": "2026-12-11 01:41:22"
   },
   "sector_hot": [
     {
-      "sector": "H 住宿餐饮",
+      "sector": "其他家电Ⅱ",
       "sector_score": 100.0,
       "sector_state": "可做",
-      "universe_count": 4,
-      "avg_pct_chg": 6.587316123763009,
+      "universe_count": 2,
+      "avg_pct_chg": 2.5368487074951847,
       "up_ratio": 100.0
     },
     {
-      "sector": "个护用品",
+      "sector": "医疗美容",
       "sector_score": 100.0,
       "sector_state": "可做",
-      "universe_count": 5,
-      "avg_pct_chg": 3.5600601320773784,
-      "up_ratio": 100.0
-    },
-    {
-      "sector": "休闲食品",
-      "sector_score": 100.0,
-      "sector_state": "可做",
-      "universe_count": 9,
-      "avg_pct_chg": 3.3653843808306476,
-      "up_ratio": 100.0
-    },
-    {
-      "sector": "养殖业",
-      "sector_score": 100.0,
-      "sector_state": "可做",
-      "universe_count": 3,
-      "avg_pct_chg": 3.319893112046637,
-      "up_ratio": 100.0
-    },
-    {
-      "sector": "教育",
-      "sector_score": 100.0,
-      "sector_state": "可做",
-      "universe_count": 3,
-      "avg_pct_chg": 2.7978130624525455,
-      "up_ratio": 100.0
-    },
-    {
-      "sector": "文娱用品",
-      "sector_score": 100.0,
-      "sector_state": "可做",
-      "universe_count": 3,
-      "avg_pct_chg": 2.7662053096861814,
-      "up_ratio": 100.0
-    },
-    {
-      "sector": "旅游及景区",
-      "sector_score": 100.0,
-      "sector_state": "可做",
-      "universe_count": 11,
-      "avg_pct_chg": 5.503997807277989,
+      "universe_count": 2,
+      "avg_pct_chg": 6.346548819695442,
       "up_ratio": 100.0
     },
     {
@@ -650,55 +610,79 @@
       "up_ratio": 100.0
     },
     {
-      "sector": "白酒Ⅱ",
+      "sector": "林业Ⅱ",
       "sector_score": 100.0,
       "sector_state": "可做",
-      "universe_count": 11,
-      "avg_pct_chg": 3.9119090942290144,
+      "universe_count": 3,
+      "avg_pct_chg": 4.12738067737769,
       "up_ratio": 100.0
     },
     {
-      "sector": "能源金属",
+      "sector": "白酒Ⅱ",
       "sector_score": 100.0,
       "sector_state": "可做",
-      "universe_count": 2,
-      "avg_pct_chg": 2.6523420822899064,
+      "universe_count": 19,
+      "avg_pct_chg": 4.074002790995255,
       "up_ratio": 100.0
     },
     {
       "sector": "酒店餐饮",
       "sector_score": 100.0,
       "sector_state": "可做",
-      "universe_count": 4,
-      "avg_pct_chg": 4.660357769986205,
+      "universe_count": 7,
+      "avg_pct_chg": 5.6691878977727646,
       "up_ratio": 100.0
     },
     {
       "sector": "非白酒",
       "sector_score": 100.0,
       "sector_state": "可做",
-      "universe_count": 7,
-      "avg_pct_chg": 4.616305341673001,
+      "universe_count": 12,
+      "avg_pct_chg": 3.8418654036504534,
+      "up_ratio": 100.0
+    },
+    {
+      "sector": "体育Ⅱ",
+      "sector_score": 98.6268802082698,
+      "sector_state": "可做",
+      "universe_count": 3,
+      "avg_pct_chg": 2.22537604165396,
+      "up_ratio": 100.0
+    },
+    {
+      "sector": "旅游及景区",
+      "sector_score": 98.47826086956522,
+      "sector_state": "可做",
+      "universe_count": 23,
+      "avg_pct_chg": 5.759796439046254,
+      "up_ratio": 100.0
+    },
+    {
+      "sector": "休闲食品",
+      "sector_score": 98.15789473684211,
+      "sector_state": "可做",
+      "universe_count": 19,
+      "avg_pct_chg": 3.684883264454568,
+      "up_ratio": 100.0
+    },
+    {
+      "sector": "房地产服务",
+      "sector_score": 97.08333333333333,
+      "sector_state": "可做",
+      "universe_count": 12,
+      "avg_pct_chg": 2.948830766085342,
+      "up_ratio": 100.0
+    },
+    {
+      "sector": "个护用品",
+      "sector_score": 96.11111111111111,
+      "sector_state": "可做",
+      "universe_count": 9,
+      "avg_pct_chg": 3.190114475206101,
       "up_ratio": 100.0
     }
   ],
   "sector_cold": [
-    {
-      "sector": "橡胶",
-      "sector_score": 37.64093460307471,
-      "sector_state": "不做",
-      "universe_count": 7,
-      "avg_pct_chg": 0.5996154920435144,
-      "up_ratio": 42.857142857142854
-    },
-    {
-      "sector": "通信服务",
-      "sector_score": 38.1524327020404,
-      "sector_state": "不做",
-      "universe_count": 8,
-      "avg_pct_chg": -0.36951345959191934,
-      "up_ratio": 25.0
-    },
     {
       "sector": "焦炭Ⅱ",
       "sector_score": 40.6838309304832,
@@ -708,76 +692,92 @@
       "up_ratio": 66.66666666666666
     },
     {
-      "sector": "炼化及贸易",
-      "sector_score": 44.85275272516934,
-      "sector_state": "谨慎",
-      "universe_count": 10,
-      "avg_pct_chg": 0.17055054503386752,
-      "up_ratio": 70.0
-    },
-    {
-      "sector": "乘用车",
-      "sector_score": 45.954834282950216,
-      "sector_state": "谨慎",
-      "universe_count": 5,
-      "avg_pct_chg": 0.4909668565900434,
-      "up_ratio": 60.0
-    },
-    {
       "sector": "油气开采Ⅱ",
-      "sector_score": 46.579057292353696,
+      "sector_score": 48.48230481359691,
       "sector_state": "谨慎",
-      "universe_count": 3,
-      "avg_pct_chg": -0.5175218748625914,
-      "up_ratio": 33.33333333333333
+      "universe_count": 4,
+      "avg_pct_chg": -0.3035390372806171,
+      "up_ratio": 50.0
     },
     {
-      "sector": "航天装备Ⅱ",
-      "sector_score": 47.09290890242237,
+      "sector": "炼化及贸易",
+      "sector_score": 48.68475056168294,
       "sector_state": "谨慎",
-      "universe_count": 6,
-      "avg_pct_chg": -0.24808488618219257,
-      "up_ratio": 16.666666666666664
+      "universe_count": 23,
+      "avg_pct_chg": 0.45434141668441463,
+      "up_ratio": 69.56521739130434
     },
     {
       "sector": "燃气Ⅱ",
-      "sector_score": 48.11696706530989,
+      "sector_score": 50.641209225148614,
       "sector_state": "谨慎",
-      "universe_count": 17,
-      "avg_pct_chg": 0.2998640012972724,
-      "up_ratio": 64.70588235294117
+      "universe_count": 25,
+      "avg_pct_chg": 0.5082418450297223,
+      "up_ratio": 68.0
     },
     {
-      "sector": "电力",
-      "sector_score": 50.309637580670994,
+      "sector": "乘用车",
+      "sector_score": 51.01826375724507,
       "sector_state": "谨慎",
-      "universe_count": 58,
-      "avg_pct_chg": 0.5102033782031641,
-      "up_ratio": 65.51724137931035
-    },
-    {
-      "sector": "航运港口",
-      "sector_score": 50.91599295243413,
-      "sector_state": "谨慎",
-      "universe_count": 26,
-      "avg_pct_chg": -0.04757064028240413,
-      "up_ratio": 46.15384615384615
-    },
-    {
-      "sector": "包装印刷",
-      "sector_score": 51.764657705291505,
-      "sector_state": "谨慎",
-      "universe_count": 13,
-      "avg_pct_chg": 0.7760084641352237,
-      "up_ratio": 61.53846153846154
+      "universe_count": 8,
+      "avg_pct_chg": 0.8286527514490152,
+      "up_ratio": 75.0
     },
     {
       "sector": "银行Ⅱ",
-      "sector_score": 53.48832313027335,
+      "sector_score": 53.402214825151475,
       "sector_state": "谨慎",
-      "universe_count": 33,
-      "avg_pct_chg": 0.3491797775698234,
-      "up_ratio": 63.63636363636363
+      "universe_count": 42,
+      "avg_pct_chg": 0.3471096316969613,
+      "up_ratio": 66.66666666666666
+    },
+    {
+      "sector": "橡胶",
+      "sector_score": 53.50821258874062,
+      "sector_state": "谨慎",
+      "universe_count": 12,
+      "avg_pct_chg": 1.1183091844147917,
+      "up_ratio": 66.66666666666666
+    },
+    {
+      "sector": "B 采矿业",
+      "sector_score": 54.18931482904207,
+      "sector_state": "谨慎",
+      "universe_count": 6,
+      "avg_pct_chg": 0.6711962991417475,
+      "up_ratio": 66.66666666666666
+    },
+    {
+      "sector": "R 文化传播",
+      "sector_score": 55.55139138775605,
+      "sector_state": "谨慎可做",
+      "universe_count": 15,
+      "avg_pct_chg": 1.743611610884543,
+      "up_ratio": 80.0
+    },
+    {
+      "sector": "航海装备Ⅱ",
+      "sector_score": 55.98780733161296,
+      "sector_state": "谨慎可做",
+      "universe_count": 5,
+      "avg_pct_chg": -0.10243853367740749,
+      "up_ratio": 40.0
+    },
+    {
+      "sector": "电力",
+      "sector_score": 55.990521334565585,
+      "sector_state": "谨慎可做",
+      "universe_count": 100,
+      "avg_pct_chg": 0.6281042669131158,
+      "up_ratio": 72.0
+    },
+    {
+      "sector": "通信服务",
+      "sector_score": 56.708996465797,
+      "sector_state": "谨慎可做",
+      "universe_count": 17,
+      "avg_pct_chg": 1.7829757637476342,
+      "up_ratio": 47.05882352941176
     }
   ],
   "leaderboards": {
@@ -785,12 +785,12 @@
       {
         "code": "000812",
         "name": "陕西金叶",
-        "industry": "C 制造业",
-        "float_mv": 3077000000.0,
+        "industry": "包装印刷",
+        "float_mv": 2994273537.0,
         "close": 3.7,
         "pct_chg": 10.11904761904763,
         "amount": 138967560.0,
-        "turnover": 4.5163,
+        "turnover": 4.6411,
         "volume": 375588.0,
         "ma20": 3.3475,
         "ma60": 3.540666666666666,
@@ -801,8 +801,8 @@
       {
         "code": "000030",
         "name": "富奥股份",
-        "industry": "C 制造业",
-        "float_mv": 6817000000.0,
+        "industry": "汽车零部件",
+        "float_mv": 6816899272.0,
         "close": 3.71,
         "pct_chg": 10.089020771513349,
         "amount": 71562561.0,
@@ -818,11 +818,11 @@
         "code": "600381",
         "name": "青海春天",
         "industry": "食品加工",
-        "float_mv": 3704000000.0,
+        "float_mv": 3481270194.0,
         "close": 5.79,
         "pct_chg": 10.076045627376432,
         "amount": 345134373.0,
-        "turnover": 9.3179,
+        "turnover": 9.914,
         "volume": 596087.0,
         "ma20": 4.3900000000000015,
         "ma60": 4.188,
@@ -834,11 +834,11 @@
         "code": "603357",
         "name": "设计总院",
         "industry": "工程咨询服务Ⅱ",
-        "float_mv": 3638000000.0000005,
+        "float_mv": 3234334570.0,
         "close": 5.9,
         "pct_chg": 10.074626865671641,
         "amount": 257716720.00000003,
-        "turnover": 7.084,
+        "turnover": 7.9682,
         "volume": 436808.0,
         "ma20": 4.9,
         "ma60": 5.464500000000001,
@@ -849,12 +849,12 @@
       {
         "code": "000721",
         "name": "西安饮食",
-        "industry": "H 住宿餐饮",
-        "float_mv": 4683000000.0,
+        "industry": "酒店餐饮",
+        "float_mv": 4682973215.0,
         "close": 8.31,
         "pct_chg": 10.066225165562923,
         "amount": 553143516.0,
-        "turnover": 11.8117,
+        "turnover": 11.8118,
         "volume": 665636.0,
         "ma20": 5.941,
         "ma60": 6.070333333333334,
@@ -865,12 +865,12 @@
       {
         "code": "002406",
         "name": "远东传动",
-        "industry": "C 制造业",
-        "float_mv": 4261000000.0,
+        "industry": "汽车零部件",
+        "float_mv": 3732817505.0,
         "close": 6.89,
         "pct_chg": 10.063897763578273,
         "amount": 320964449.0,
-        "turnover": 7.5326,
+        "turnover": 8.5985,
         "volume": 465841.0,
         "ma20": 6.077500000000001,
         "ma60": 6.237499999999999,
@@ -881,12 +881,12 @@
       {
         "code": "002467",
         "name": "二六三",
-        "industry": "I 信息技术",
-        "float_mv": 8398000000.0,
+        "industry": "通信服务",
+        "float_mv": 7167249908.0,
         "close": 5.58,
         "pct_chg": 10.059171597633132,
         "amount": 1257560136.0,
-        "turnover": 14.9745,
+        "turnover": 17.5459,
         "volume": 2253692.0,
         "ma20": 4.318499999999999,
         "ma60": 4.5755,
@@ -898,11 +898,11 @@
         "code": "603027",
         "name": "千禾味业",
         "industry": "调味发酵品Ⅱ",
-        "float_mv": 10659000000.0,
+        "float_mv": 10100306065.0,
         "close": 7.66,
         "pct_chg": 10.05747126436782,
         "amount": 581017128.0,
-        "turnover": 5.451,
+        "turnover": 5.7525,
         "volume": 758508.0,
         "ma20": 6.790000000000001,
         "ma60": 7.104166666666668,
@@ -913,12 +913,12 @@
       {
         "code": "002148",
         "name": "北纬科技",
-        "industry": "I 信息技术",
-        "float_mv": 4330000000.0,
+        "industry": "通信服务",
+        "float_mv": 4018647104.0,
         "close": 8.87,
         "pct_chg": 10.049627791563259,
         "amount": 1210700893.0,
-        "turnover": 27.9608,
+        "turnover": 30.1271,
         "volume": 1364939.0,
         "ma20": 9.5485,
         "ma60": 7.307500000000001,
@@ -929,12 +929,12 @@
       {
         "code": "000978",
         "name": "桂林旅游",
-        "industry": "N 公共环保",
-        "float_mv": 3497000000.0,
+        "industry": "旅游及景区",
+        "float_mv": 3440693488.0,
         "close": 6.79,
         "pct_chg": 10.048622366288495,
         "amount": 474428164.0,
-        "turnover": 13.5667,
+        "turnover": 13.7887,
         "volume": 698716.0,
         "ma20": 5.795,
         "ma60": 6.671833333333336,
@@ -945,12 +945,12 @@
       {
         "code": "000530",
         "name": "冰山冷热",
-        "industry": "C 制造业",
-        "float_mv": 7501000000.000001,
+        "industry": "通用设备",
+        "float_mv": 7687495247.0,
         "close": 11.72,
         "pct_chg": 10.046948356807514,
         "amount": 2316135700.0,
-        "turnover": 30.8777,
+        "turnover": 30.1286,
         "volume": 1976225.0,
         "ma20": 12.958000000000002,
         "ma60": 9.081,
@@ -962,11 +962,11 @@
         "code": "603890",
         "name": "春秋电子",
         "industry": "消费电子",
-        "float_mv": 6556999999.999999,
+        "float_mv": 6219560747.0,
         "close": 11.83,
         "pct_chg": 10.046511627906977,
         "amount": 164840403.0,
-        "turnover": 2.514,
+        "turnover": 2.6504,
         "volume": 139341.0,
         "ma20": 11.108,
         "ma60": 13.288833333333333,
@@ -978,11 +978,11 @@
         "code": "603360",
         "name": "百傲化学",
         "industry": "农化制品",
-        "float_mv": 8390000000.000001,
+        "float_mv": 8743048837.0,
         "close": 12.49,
         "pct_chg": 10.044052863436129,
         "amount": 1047664947.0,
-        "turnover": 12.4871,
+        "turnover": 11.9828,
         "volume": 838803.0,
         "ma20": 10.4235,
         "ma60": 11.065666666666665,
@@ -994,11 +994,11 @@
         "code": "603191",
         "name": "望变电气",
         "industry": "电网设备",
-        "float_mv": 4054999999.9999995,
+        "float_mv": 3761596885.0,
         "close": 11.18,
         "pct_chg": 10.039370078740154,
         "amount": 138742682.0,
-        "turnover": 3.4215,
+        "turnover": 3.6884,
         "volume": 124099.0,
         "ma20": 10.246999999999998,
         "ma60": 11.740333333333332,
@@ -1009,12 +1009,12 @@
       {
         "code": "002248",
         "name": "华东数控",
-        "industry": "C 制造业",
-        "float_mv": 2998000000.0,
+        "industry": "通用设备",
+        "float_mv": 2902758464.0,
         "close": 10.2,
         "pct_chg": 10.032362459546922,
         "amount": 737069340.0,
-        "turnover": 24.5854,
+        "turnover": 25.392,
         "volume": 722617.0,
         "ma20": 8.9175,
         "ma60": 8.947833333333334,
@@ -1027,12 +1027,12 @@
       {
         "code": "001255",
         "name": "博菲电气",
-        "industry": "C 制造业",
-        "float_mv": 2346000000.0,
+        "industry": "塑料",
+        "float_mv": 1919534670.0,
         "close": 27.62,
         "pct_chg": -10.003258390355164,
         "amount": 470492890.0,
-        "turnover": 20.0551,
+        "turnover": 24.5108,
         "volume": 170345.0,
         "ma20": 22.654,
         "ma60": 24.617166666666666,
@@ -1044,11 +1044,11 @@
         "code": "603038",
         "name": "华立股份",
         "industry": "装修建材",
-        "float_mv": 3332000000.0,
+        "float_mv": 3444440499.0,
         "close": 13.72,
         "pct_chg": -9.914642153644122,
         "amount": 675052812.0,
-        "turnover": 20.2597,
+        "turnover": 19.5983,
         "volume": 492021.0,
         "ma20": 12.213,
         "ma60": 13.811,
@@ -1059,12 +1059,12 @@
       {
         "code": "000536",
         "name": "华映科技",
-        "industry": "C 制造业",
-        "float_mv": 9395000000.0,
+        "industry": "光学光电子",
+        "float_mv": 9698875296.0,
         "close": 3.7,
         "pct_chg": -8.415841584158413,
         "amount": 1529921140.0,
-        "turnover": 16.2844,
+        "turnover": 15.7742,
         "volume": 4134922.0,
         "ma20": 3.3214999999999995,
         "ma60": 3.264166666666666,
@@ -1075,12 +1075,12 @@
       {
         "code": "002331",
         "name": "皖通科技",
-        "industry": "I 信息技术",
-        "float_mv": 2926000000.0,
+        "industry": "IT服务Ⅱ",
+        "float_mv": 2833121744.0,
         "close": 7.44,
         "pct_chg": -7.6923076923076925,
         "amount": 622582920.0,
-        "turnover": 21.2776,
+        "turnover": 21.9752,
         "volume": 836805.0,
         "ma20": 6.875,
         "ma60": 6.947166666666669,
@@ -1092,11 +1092,11 @@
         "code": "603270",
         "name": "金帝股份",
         "industry": "通用设备",
-        "float_mv": 3141000000.0,
+        "float_mv": 3098016843.0,
         "close": 30.28,
         "pct_chg": -6.021104903786461,
         "amount": 611792260.0,
-        "turnover": 19.4776,
+        "turnover": 19.7479,
         "volume": 202045.0,
         "ma20": 25.805500000000002,
         "ma60": 28.318999999999992,
@@ -1107,12 +1107,12 @@
       {
         "code": "002261",
         "name": "拓维信息",
-        "industry": "I 信息技术",
-        "float_mv": 35529000000.0,
+        "industry": "软件开发",
+        "float_mv": 35391737253.0,
         "close": 32.01,
         "pct_chg": -5.295857988165678,
         "amount": 10062871665.0,
-        "turnover": 28.323,
+        "turnover": 28.4328,
         "volume": 3143665.0,
         "ma20": 25.932000000000006,
         "ma60": 23.940333333333335,
@@ -1123,12 +1123,12 @@
       {
         "code": "002144",
         "name": "宏达高科",
-        "industry": "C 制造业",
-        "float_mv": 1254000000.0,
+        "industry": "纺织制造",
+        "float_mv": 1232049849.0,
         "close": 9.17,
         "pct_chg": -5.268595041322312,
         "amount": 212264409.0,
-        "turnover": 16.927,
+        "turnover": 17.2286,
         "volume": 231477.0,
         "ma20": 9.852,
         "ma60": 10.093166666666665,
@@ -1139,12 +1139,12 @@
       {
         "code": "002638",
         "name": "勤上股份",
-        "industry": "C 制造业",
-        "float_mv": 5817000000.0,
+        "industry": "照明设备Ⅱ",
+        "float_mv": 5843577639.0,
         "close": 4.37,
         "pct_chg": -5.206073752711501,
         "amount": 202534642.0,
-        "turnover": 3.4818,
+        "turnover": 3.4659,
         "volume": 463466.0,
         "ma20": 4.4315,
         "ma60": 4.307833333333334,
@@ -1155,12 +1155,12 @@
       {
         "code": "002286",
         "name": "保龄宝",
-        "industry": "C 制造业",
-        "float_mv": 3142000000.0,
+        "industry": "农产品加工",
+        "float_mv": 3038848249.0,
         "close": 8.6,
         "pct_chg": -5.181918412348408,
         "amount": 476189740.0,
-        "turnover": 15.1556,
+        "turnover": 15.6701,
         "volume": 553709.0,
         "ma20": 8.918000000000001,
         "ma60": 8.485166666666666,
@@ -1171,12 +1171,12 @@
       {
         "code": "000678",
         "name": "襄阳轴承",
-        "industry": "C 制造业",
-        "float_mv": 7763000000.0,
+        "industry": "汽车零部件",
+        "float_mv": 7790419959.0,
         "close": 17.42,
         "pct_chg": -5.068119891008172,
         "amount": 1605545656.0000002,
-        "turnover": 20.682,
+        "turnover": 20.6092,
         "volume": 921668.0,
         "ma20": 18.443000000000005,
         "ma60": 15.029000000000002,
@@ -1187,12 +1187,12 @@
       {
         "code": "002338",
         "name": "奥普光电",
-        "industry": "C 制造业",
-        "float_mv": 9602000000.0,
+        "industry": "军工电子Ⅱ",
+        "float_mv": 9808800000.0,
         "close": 42.59,
         "pct_chg": -5.039018952062426,
         "amount": 1111241244.0,
-        "turnover": 11.573,
+        "turnover": 11.329,
         "volume": 260916.0,
         "ma20": 37.96,
         "ma60": 38.892,
@@ -1204,11 +1204,11 @@
         "code": "601857",
         "name": "中国石油",
         "industry": "炼化及贸易",
-        "float_mv": 1968972000000.0,
+        "float_mv": 1977068570158.0,
         "close": 12.18,
         "pct_chg": -4.992199687987524,
         "amount": 2593491054.0,
-        "turnover": 0.1317,
+        "turnover": 0.1312,
         "volume": 2129303.0,
         "ma20": 12.55,
         "ma60": 12.244833333333332,
@@ -1219,12 +1219,12 @@
       {
         "code": "000521",
         "name": "长虹美菱",
-        "industry": "C 制造业",
-        "float_mv": 5436000000.0,
+        "industry": "白色家电",
+        "float_mv": 5715636282.0,
         "close": 6.36,
         "pct_chg": -4.790419161676638,
         "amount": 1601178972.0,
-        "turnover": 29.4551,
+        "turnover": 28.014,
         "volume": 2517577.0,
         "ma20": 4.921,
         "ma60": 4.452166666666668,
@@ -1235,12 +1235,12 @@
       {
         "code": "002947",
         "name": "恒铭达",
-        "industry": "C 制造业",
-        "float_mv": 9320000000.0,
+        "industry": "消费电子",
+        "float_mv": 9516596867.0,
         "close": 49.06,
         "pct_chg": -4.55252918287937,
         "amount": 668952724.0,
-        "turnover": 7.1776,
+        "turnover": 7.0293,
         "volume": 136354.0,
         "ma20": 46.36750000000001,
         "ma60": 50.92016666666667,
@@ -1252,11 +1252,11 @@
         "code": "600028",
         "name": "中国石化",
         "industry": "炼化及贸易",
-        "float_mv": 530030000000.0,
+        "float_mv": 530976504803.0,
         "close": 5.6,
         "pct_chg": -4.436860068259397,
         "amount": 2473956240.0,
-        "turnover": 0.4668,
+        "turnover": 0.4659,
         "volume": 4417779.0,
         "ma20": 5.823500000000001,
         "ma60": 5.579083333333336,
@@ -1269,12 +1269,12 @@
       {
         "code": "000158",
         "name": "常山北明",
-        "industry": "I 信息技术",
-        "float_mv": 38812000000.0,
+        "industry": "IT服务Ⅱ",
+        "float_mv": 41229483278.0,
         "close": 25.4,
         "pct_chg": 0.5940594059405885,
         "amount": 10707639240.0,
-        "turnover": 27.5885,
+        "turnover": 25.9708,
         "volume": 4215606.0,
         "ma20": 17.1515,
         "ma60": 13.734499999999999,
@@ -1286,11 +1286,11 @@
         "code": "600410",
         "name": "华胜天成",
         "industry": "IT服务Ⅱ",
-        "float_mv": 30154000000.000004,
+        "float_mv": 30372902719.0,
         "close": 27.83,
         "pct_chg": -2.385128025254308,
         "amount": 10181800310.0,
-        "turnover": 33.766,
+        "turnover": 33.5226,
         "volume": 3658570.0,
         "ma20": 21.302,
         "ma60": 16.114166666666662,
@@ -1301,12 +1301,12 @@
       {
         "code": "002261",
         "name": "拓维信息",
-        "industry": "I 信息技术",
-        "float_mv": 35529000000.0,
+        "industry": "软件开发",
+        "float_mv": 35391737253.0,
         "close": 32.01,
         "pct_chg": -5.295857988165678,
         "amount": 10062871665.0,
-        "turnover": 28.323,
+        "turnover": 28.4328,
         "volume": 3143665.0,
         "ma20": 25.932000000000006,
         "ma60": 23.940333333333335,
@@ -1317,12 +1317,12 @@
       {
         "code": "002371",
         "name": "北方华创",
-        "industry": "C 制造业",
-        "float_mv": 394537000000.0,
+        "industry": "半导体",
+        "float_mv": 390776212507.0,
         "close": 553.49,
         "pct_chg": 4.239331048250404,
         "amount": 9981749358.0,
-        "turnover": 2.53,
+        "turnover": 2.5543,
         "volume": 180342.0,
         "ma20": 548.4224999999999,
         "ma60": 572.4058333333334,
@@ -1334,11 +1334,11 @@
         "code": "600839",
         "name": "四川长虹",
         "industry": "黑色家电",
-        "float_mv": 36366000000.0,
+        "float_mv": 37196566566.0,
         "close": 8.75,
         "pct_chg": 3.672985781990527,
         "amount": 8684833500.0,
-        "turnover": 23.8817,
+        "turnover": 23.3485,
         "volume": 9925524.0,
         "ma20": 6.770500000000001,
         "ma60": 6.287333333333335,
@@ -1349,12 +1349,12 @@
       {
         "code": "002384",
         "name": "东山精密",
-        "industry": "C 制造业",
-        "float_mv": 97043000000.0,
+        "industry": "元件",
+        "float_mv": 98109988337.0,
         "close": 74.43,
         "pct_chg": 1.500068184917508,
         "amount": 7913427372.000001,
-        "turnover": 8.1546,
+        "turnover": 8.0659,
         "volume": 1063204.0,
         "ma20": 76.98499999999999,
         "ma60": 116.4661666666667,
@@ -1366,11 +1366,11 @@
         "code": "603986",
         "name": "兆易创新",
         "industry": "半导体",
-        "float_mv": 146217000000.0,
+        "float_mv": 145384904561.0,
         "close": 227.06,
         "pct_chg": 2.1045058008813773,
         "amount": 7911338050.0,
-        "turnover": 5.4107,
+        "turnover": 5.4417,
         "volume": 348425.0,
         "ma20": 223.122,
         "ma60": 282.24116666666663,
@@ -1381,12 +1381,12 @@
       {
         "code": "000066",
         "name": "中国长城",
-        "industry": "C 制造业",
-        "float_mv": 44029000000.0,
+        "industry": "计算机设备",
+        "float_mv": 45513072614.0,
         "close": 14.35,
         "pct_chg": -1.7796030116358645,
         "amount": 6359380440.0,
-        "turnover": 14.4436,
+        "turnover": 13.9726,
         "volume": 4431624.0,
         "ma20": 12.245999999999999,
         "ma60": 12.730166666666666,
@@ -1398,11 +1398,11 @@
         "code": "600584",
         "name": "长电科技",
         "industry": "半导体",
-        "float_mv": 100601000000.0,
+        "float_mv": 100922981748.0,
         "close": 58.35,
         "pct_chg": 3.183023872679053,
         "amount": 6183489540.0,
-        "turnover": 6.1465,
+        "turnover": 6.1269,
         "volume": 1059724.0,
         "ma20": 54.5705,
         "ma60": 58.208,
@@ -1413,12 +1413,12 @@
       {
         "code": "002281",
         "name": "光迅科技",
-        "industry": "C 制造业",
-        "float_mv": 80961000000.0,
+        "industry": "通信设备",
+        "float_mv": 80316520059.0,
         "close": 107.1,
         "pct_chg": -0.3257328990228092,
         "amount": 5369276430.0,
-        "turnover": 6.6319,
+        "turnover": 6.6851,
         "volume": 501333.0,
         "ma20": 95.21,
         "ma60": 125.34100000000002,
@@ -1430,11 +1430,11 @@
         "code": "601899",
         "name": "紫金矿业",
         "industry": "工业金属",
-        "float_mv": 504743999999.99994,
+        "float_mv": 498563393988.0,
         "close": 25.16,
         "pct_chg": 1.451612903225804,
         "amount": 5310158896.0,
-        "turnover": 1.052,
+        "turnover": 1.0651,
         "volume": 2110556.0,
         "ma20": 24.566000000000003,
         "ma60": 27.91266666666667,
@@ -1446,11 +1446,11 @@
         "code": "601138",
         "name": "工业富联",
         "industry": "消费电子",
-        "float_mv": 725897000000.0,
+        "float_mv": 711212267459.0,
         "close": 37.53,
         "pct_chg": 0.6706008583690988,
         "amount": 5263233471.0,
-        "turnover": 0.7251,
+        "turnover": 0.74,
         "volume": 1402407.0,
         "ma20": 40.0265,
         "ma60": 48.14816666666668,
@@ -1462,11 +1462,11 @@
         "code": "603259",
         "name": "药明康德",
         "industry": "医疗服务",
-        "float_mv": 360357000000.0,
+        "float_mv": 362830212088.0,
         "close": 147.18,
         "pct_chg": -1.6570894026459906,
         "amount": 5156848686.0,
-        "turnover": 1.431,
+        "turnover": 1.4213,
         "volume": 350377.0,
         "ma20": 148.24849999999998,
         "ma60": 151.24216666666663,
@@ -1478,11 +1478,11 @@
         "code": "603893",
         "name": "瑞芯微",
         "industry": "半导体",
-        "float_mv": 87218000000.0,
+        "float_mv": 89453590875.0,
         "close": 216.62,
         "pct_chg": -1.9907700660573728,
         "amount": 4977754304.0,
-        "turnover": 5.7073,
+        "turnover": 5.5646,
         "volume": 229792.0,
         "ma20": 212.72450000000003,
         "ma60": 203.64133333333334,
@@ -1493,12 +1493,12 @@
       {
         "code": "002642",
         "name": "荣联科技",
-        "industry": "I 信息技术",
-        "float_mv": 8343000000.000001,
+        "industry": "IT服务Ⅱ",
+        "float_mv": 9566451326.0,
         "close": 14.01,
         "pct_chg": 9.968602825745679,
         "amount": 4465852818.0,
-        "turnover": 53.5281,
+        "turnover": 46.6824,
         "volume": 3187618.0,
         "ma20": 9.674,
         "ma60": 7.830000000000001,
