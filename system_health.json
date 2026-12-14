@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T14:20:48",
+  "generated_at": "2026-12-14T14:42:29",
   "latest_bar_date": "2026-12-11",
   "latest_indicator_date": "2026-12-11",
-  "latest_signal_trade_date": "2026-12-11",
-  "latest_scan_ts": "2026-12-11T15:47:00",
-  "candidate_count": 150,
+  "latest_signal_trade_date": "2026-12-14",
+  "latest_scan_ts": "2026-12-14T14:41:26",
+  "candidate_count": 50,
   "data_age_days": 3,
   "main_non_st": 3118,
   "main_non_st_latest_bar": 3052,
@@ -137,6 +137,11 @@
     }
   ],
   "alerts": [
+    {
+      "level": "P0",
+      "item": "策略候选日期落后于日K",
+      "detail": "candidate_signals=2026-12-14, daily_bars=2026-12-11"
+    },
     {
       "level": "P2",
       "item": "主板非ST原始覆盖率低于99%",
