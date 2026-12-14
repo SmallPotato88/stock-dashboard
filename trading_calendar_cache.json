@@ -770,7 +770,7 @@
     "source": "canonical_premarket_safe_checker"
   },
   "2026-12-14": {
-    "fetched_at": "2026-12-14T13:11:00",
+    "fetched_at": "2026-12-14T13:31:00",
     "is_trading_day": true,
     "source": "canonical_premarket_safe_checker"
   }
