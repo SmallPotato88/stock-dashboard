@@ -453,6 +453,14 @@
       "avg_loss_pct": -1.95,
       "recent_samples": [
         {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-14",
+          "pct_chg": 1.25,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-14",
@@ -461,10 +469,18 @@
           "close_pos": 0.0
         },
         {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-14",
+          "pct_chg": 1.33,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-14",
-          "pct_chg": 0.31,
+          "pct_chg": 0.12,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,23 +488,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-14",
-          "pct_chg": 0.59,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-14",
-          "pct_chg": 1.43,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-14",
-          "pct_chg": 1.4,
+          "pct_chg": 0.54,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -541,22 +541,6 @@
       "avg_win_pct": 2.038,
       "avg_loss_pct": -1.797,
       "recent_samples": [
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-14",
-          "pct_chg": 2.21,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-14",
-          "pct_chg": -0.11,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
         {
           "code": "603799",
           "name": "华友钴业",
@@ -620,6 +604,22 @@
           "pct_chg": 0.12,
           "vol_ratio5": 2.09,
           "close_pos": 0.97
+        },
+        {
+          "code": "605588",
+          "name": "冠石科技",
+          "date": "2026-12-11",
+          "pct_chg": -3.95,
+          "vol_ratio5": 1.02,
+          "close_pos": 0.48
+        },
+        {
+          "code": "605399",
+          "name": "晨光新材",
+          "date": "2026-12-11",
+          "pct_chg": -1.06,
+          "vol_ratio5": 1.01,
+          "close_pos": 0.5
         }
       ]
     }
