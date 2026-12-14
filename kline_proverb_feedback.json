@@ -453,18 +453,18 @@
       "avg_loss_pct": -1.95,
       "recent_samples": [
         {
-          "code": "000988",
-          "name": "华工科技",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-12-14",
-          "pct_chg": 2.19,
+          "pct_chg": 1.16,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "603019",
+          "name": "中科曙光",
           "date": "2026-12-14",
-          "pct_chg": 4.12,
+          "pct_chg": 1.64,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +472,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-14",
-          "pct_chg": 1.43,
+          "pct_chg": 1.65,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,7 +545,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-14",
-          "pct_chg": 1.57,
+          "pct_chg": 2.0,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
