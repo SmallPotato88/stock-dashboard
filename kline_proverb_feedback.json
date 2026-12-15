@@ -453,6 +453,14 @@
       "avg_loss_pct": -1.95,
       "recent_samples": [
         {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-15",
+          "pct_chg": 0.71,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-14",
@@ -523,14 +531,6 @@
           "pct_chg": 0.06,
           "vol_ratio5": 0.81,
           "close_pos": 0.15
-        },
-        {
-          "code": "605499",
-          "name": "东鹏饮料",
-          "date": "2026-12-14",
-          "pct_chg": 1.22,
-          "vol_ratio5": 0.97,
-          "close_pos": 0.64
         }
       ]
     },
@@ -542,18 +542,18 @@
       "avg_loss_pct": -1.797,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-15",
-          "pct_chg": -0.53,
+          "pct_chg": -1.49,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "000933",
-          "name": "神火股份",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-12-15",
-          "pct_chg": 0.0,
+          "pct_chg": -0.47,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +561,7 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-15",
-          "pct_chg": -0.36,
+          "pct_chg": -0.51,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -569,15 +569,15 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-15",
-          "pct_chg": -0.36,
+          "pct_chg": -0.24,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "000933",
+          "name": "神火股份",
           "date": "2026-12-15",
-          "pct_chg": -1.17,
+          "pct_chg": 0.05,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
