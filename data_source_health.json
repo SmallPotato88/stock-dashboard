@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:51:06",
+  "generated_at": "2026-12-15T09:01:37",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-14",
     "latest_indicator_date": "2026-12-14",
     "latest_signal_trade_date": "2026-12-14",
-    "dashboard_generated_at": "2026-12-14T15:47:15",
+    "dashboard_generated_at": "2026-12-14T15:56:31",
     "dashboard_trade_date": "2026-12-14",
     "dashboard_data_date": "2026-12-14",
-    "realtime_snapshot_generated_at": "2026-12-14T15:47:15",
+    "realtime_snapshot_generated_at": "2026-12-14T15:56:32",
     "stock_detail_count": 108,
     "watchlist_count": 9,
     "main_non_st": 3118,
@@ -30,7 +30,7 @@
       "table": "quote_enrichment",
       "rows": 5073,
       "latest_fetched_at": "2026-12-14T15:00:16",
-      "age_days": 0,
+      "age_days": 1,
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "table": "baidu_kline_enrichment",
       "rows": 3,
       "latest_fetched_at": "2026-05-22 16:18:42",
-      "age_days": 206,
+      "age_days": 207,
       "status": "warn"
     },
     {
@@ -48,7 +48,7 @@
       "table": "stock_risk_enrichment",
       "rows": 97,
       "latest_fetched_at": "2026-05-27 06:46:46",
-      "age_days": 201,
+      "age_days": 202,
       "status": "warn"
     },
     {
@@ -57,7 +57,7 @@
       "table": "stock_news_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 67,
+      "age_days": 68,
       "status": "warn"
     },
     {
@@ -66,7 +66,7 @@
       "table": "stock_moneyflow_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 67,
+      "age_days": 68,
       "status": "warn"
     },
     {
@@ -75,7 +75,7 @@
       "table": "stock_research_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 67,
+      "age_days": 68,
       "status": "warn"
     },
     {
@@ -84,7 +84,7 @@
       "table": "market_signal_enrichment",
       "rows": 1,
       "latest_fetched_at": "2026-05-27 06:46:47",
-      "age_days": 201,
+      "age_days": 202,
       "status": "warn"
     }
   ],
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 112,
+      "latency_ms": 129,
       "bytes_sampled": 462
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 29,
+      "latency_ms": 28,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 336,
+      "latency_ms": 224,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": false,
       "status": null,
-      "latency_ms": 12498,
+      "latency_ms": 9427,
       "error": "URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))"
     }
   },
@@ -118,19 +118,19 @@
     "github_pages": {
       "ok": false,
       "status": null,
-      "latency_ms": 12498,
+      "latency_ms": 9427,
       "error": "URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))"
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "7240e63d7503c0d80e98d9a950db9a34c9a1e35b",
+      "head": "b93ab6dca1b47503b8e1947a2a6c53ade7c875b1",
       "error": ""
     },
     "gitee_repo_head": {
       "ok": true,
       "remote": "gitee",
-      "head": "62312e1aaeb79e9f3230aeb94b0043dffb243a5f",
+      "head": "374cb12756c475a072f1cdb91a2a30a89674dd51",
       "error": ""
     }
   },
@@ -179,7 +179,7 @@
     {
       "level": "P1",
       "item": "GitHub Pages 数据不可访问",
-      "detail": "{'ok': False, 'status': None, 'latency_ms': 12498, 'error': \"URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))\"}"
+      "detail": "{'ok': False, 'status': None, 'latency_ms': 9427, 'error': \"URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))\"}"
     }
   ]
 }
