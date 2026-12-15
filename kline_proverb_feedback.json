@@ -455,22 +455,6 @@
         {
           "code": "603799",
           "name": "华友钴业",
-          "date": "2026-12-15",
-          "pct_chg": -0.85,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-15",
-          "pct_chg": 5.28,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
           "date": "2026-12-14",
           "pct_chg": 1.37,
           "vol_ratio5": 0.89,
@@ -531,6 +515,22 @@
           "pct_chg": -1.36,
           "vol_ratio5": 1.04,
           "close_pos": 0.22
+        },
+        {
+          "code": "605507",
+          "name": "国邦医药",
+          "date": "2026-12-14",
+          "pct_chg": 0.06,
+          "vol_ratio5": 0.81,
+          "close_pos": 0.15
+        },
+        {
+          "code": "605499",
+          "name": "东鹏饮料",
+          "date": "2026-12-14",
+          "pct_chg": 1.22,
+          "vol_ratio5": 0.97,
+          "close_pos": 0.64
         }
       ]
     },
@@ -542,22 +542,6 @@
       "avg_loss_pct": -1.797,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-15",
-          "pct_chg": -0.85,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-15",
-          "pct_chg": -1.58,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-15",
@@ -566,10 +550,10 @@
           "close_pos": 0.0
         },
         {
-          "code": "002460",
-          "name": "赣锋锂业",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-15",
-          "pct_chg": -0.95,
+          "pct_chg": -1.25,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -577,7 +561,23 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-15",
-          "pct_chg": -1.14,
+          "pct_chg": -0.39,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-15",
+          "pct_chg": -0.3,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-15",
+          "pct_chg": -0.44,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
