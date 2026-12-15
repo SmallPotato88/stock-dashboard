@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:31:31",
+  "generated_at": "2026-12-15T12:51:23",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,7 +11,7 @@
     "latest_bar_date": "2026-12-14",
     "latest_indicator_date": "2026-12-14",
     "latest_signal_trade_date": "2026-12-14",
-    "dashboard_generated_at": "2026-12-15T12:26:22",
+    "dashboard_generated_at": "2026-12-15T12:36:43",
     "dashboard_trade_date": "2026-12-14",
     "dashboard_data_date": "2026-12-14",
     "realtime_snapshot_generated_at": "2026-12-15T11:21:31",
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-15T12:28:12",
+      "latest_fetched_at": "2026-12-15T12:46:26",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 118,
+      "latency_ms": 103,
       "bytes_sampled": 465
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 118,
+      "latency_ms": 132,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 252,
+      "latency_ms": 206,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": false,
       "status": null,
-      "latency_ms": 17372,
+      "latency_ms": 9353,
       "error": "URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))"
     }
   },
@@ -118,13 +118,13 @@
     "github_pages": {
       "ok": false,
       "status": null,
-      "latency_ms": 17372,
+      "latency_ms": 9353,
       "error": "URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))"
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "392f05d0adda8d24754b0ecf8bf9fa5e25ef80ce",
+      "head": "d8c482c2f81cb15e446d2605ea7ddd2d3b8a12c3",
       "error": ""
     },
     "gitee_repo_head": {
@@ -179,7 +179,7 @@
     {
       "level": "P1",
       "item": "GitHub Pages 数据不可访问",
-      "detail": "{'ok': False, 'status': None, 'latency_ms': 17372, 'error': \"URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))\"}"
+      "detail": "{'ok': False, 'status': None, 'latency_ms': 9353, 'error': \"URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))\"}"
     }
   ]
 }
