@@ -456,7 +456,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-15",
-          "pct_chg": -1.49,
+          "pct_chg": -1.5,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,7 +464,7 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-15",
-          "pct_chg": -0.74,
+          "pct_chg": -1.15,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,15 +472,15 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-15",
-          "pct_chg": -0.8,
+          "pct_chg": -0.66,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002273",
-          "name": "水晶光电",
+          "code": "601021",
+          "name": "春秋航空",
           "date": "2026-12-15",
-          "pct_chg": -0.33,
+          "pct_chg": 0.41,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -488,7 +488,7 @@
           "code": "601127",
           "name": "赛力斯",
           "date": "2026-12-15",
-          "pct_chg": 4.87,
+          "pct_chg": 4.8,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -542,10 +542,26 @@
       "avg_loss_pct": -1.797,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
+          "code": "002460",
+          "name": "赣锋锂业",
           "date": "2026-12-15",
-          "pct_chg": -0.74,
+          "pct_chg": -1.36,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-15",
+          "pct_chg": -0.66,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-15",
+          "pct_chg": -2.38,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -604,22 +620,6 @@
           "pct_chg": 4.03,
           "vol_ratio5": 1.79,
           "close_pos": 0.48
-        },
-        {
-          "code": "605500",
-          "name": "森林包装",
-          "date": "2026-12-14",
-          "pct_chg": 0.32,
-          "vol_ratio5": 1.04,
-          "close_pos": 0.57
-        },
-        {
-          "code": "605388",
-          "name": "均瑶健康",
-          "date": "2026-12-14",
-          "pct_chg": -0.53,
-          "vol_ratio5": 1.02,
-          "close_pos": 0.36
         }
       ]
     }
