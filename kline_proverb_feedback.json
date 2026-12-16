@@ -453,18 +453,18 @@
       "avg_loss_pct": -1.949,
       "recent_samples": [
         {
-          "code": "000933",
-          "name": "神火股份",
+          "code": "000988",
+          "name": "华工科技",
           "date": "2026-12-16",
-          "pct_chg": -0.52,
+          "pct_chg": -0.29,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "000988",
-          "name": "华工科技",
+          "code": "000933",
+          "name": "神火股份",
           "date": "2026-12-16",
-          "pct_chg": -0.22,
+          "pct_chg": -0.47,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +472,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-16",
-          "pct_chg": -0.21,
+          "pct_chg": -0.14,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,15 +545,7 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-16",
-          "pct_chg": -0.22,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-16",
-          "pct_chg": -2.36,
+          "pct_chg": -0.29,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +612,14 @@
           "pct_chg": 1.67,
           "vol_ratio5": 1.04,
           "close_pos": 0.82
+        },
+        {
+          "code": "605399",
+          "name": "晨光新材",
+          "date": "2026-12-15",
+          "pct_chg": -0.21,
+          "vol_ratio5": 0.49,
+          "close_pos": 0.71
         }
       ]
     }
