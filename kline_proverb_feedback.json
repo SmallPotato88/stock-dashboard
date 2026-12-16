@@ -453,42 +453,10 @@
       "avg_loss_pct": -1.949,
       "recent_samples": [
         {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-12-16",
-          "pct_chg": 0.28,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-16",
-          "pct_chg": -1.56,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-16",
-          "pct_chg": 0.27,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002273",
-          "name": "水晶光电",
-          "date": "2026-12-16",
-          "pct_chg": 1.19,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-16",
-          "pct_chg": 1.13,
+          "pct_chg": -1.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -497,6 +465,14 @@
           "name": "中科曙光",
           "date": "2026-12-16",
           "pct_chg": -0.11,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-16",
+          "pct_chg": 1.66,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +507,30 @@
           "pct_chg": -0.78,
           "vol_ratio5": 0.5,
           "close_pos": 0.25
+        },
+        {
+          "code": "605500",
+          "name": "森林包装",
+          "date": "2026-12-15",
+          "pct_chg": -1.78,
+          "vol_ratio5": 0.94,
+          "close_pos": 0.13
+        },
+        {
+          "code": "605378",
+          "name": "野马电池",
+          "date": "2026-12-15",
+          "pct_chg": -1.08,
+          "vol_ratio5": 1.22,
+          "close_pos": 0.43
+        },
+        {
+          "code": "605369",
+          "name": "拱东医疗",
+          "date": "2026-12-15",
+          "pct_chg": -0.18,
+          "vol_ratio5": 0.9,
+          "close_pos": 0.25
         }
       ]
     },
@@ -545,7 +545,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-16",
-          "pct_chg": -1.56,
+          "pct_chg": -1.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -553,7 +553,7 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-16",
-          "pct_chg": -1.93,
+          "pct_chg": -1.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
