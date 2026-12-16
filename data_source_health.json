@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:41:39",
+  "generated_at": "2026-12-16T12:46:52",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,7 +11,7 @@
     "latest_bar_date": "2026-12-15",
     "latest_indicator_date": "2026-12-15",
     "latest_signal_trade_date": "2026-12-15",
-    "dashboard_generated_at": "2026-12-16T12:27:06",
+    "dashboard_generated_at": "2026-12-16T12:41:41",
     "dashboard_trade_date": "2026-12-15",
     "dashboard_data_date": "2026-12-15",
     "realtime_snapshot_generated_at": "2026-12-16T11:27:08",
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-16T12:35:57",
+      "latest_fetched_at": "2026-12-16T12:43:30",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 122,
+      "latency_ms": 110,
       "bytes_sampled": 463
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 40,
+      "latency_ms": 39,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 337,
+      "latency_ms": 301,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 2704,
+      "latency_ms": 15932,
       "bytes_sampled": 512
     }
   },
@@ -118,13 +118,13 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 2704,
+      "latency_ms": 15932,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "8408673822fa04cd4c2b00d75eebe3e957f7f625",
+      "head": "9fb785fb8e2b9cdaca3e8406954bb0a7f8b2eeea",
       "error": ""
     },
     "gitee_repo_head": {
