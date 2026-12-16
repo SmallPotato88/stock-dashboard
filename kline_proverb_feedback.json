@@ -456,7 +456,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-16",
-          "pct_chg": 1.07,
+          "pct_chg": 1.08,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,7 +545,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-16",
-          "pct_chg": -2.07,
+          "pct_chg": -2.17,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -553,15 +553,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-16",
-          "pct_chg": 0.49,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-16",
-          "pct_chg": -2.03,
+          "pct_chg": 0.41,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +612,14 @@
           "pct_chg": -1.65,
           "vol_ratio5": 0.77,
           "close_pos": 0.48
+        },
+        {
+          "code": "605566",
+          "name": "福莱蒽特",
+          "date": "2026-12-15",
+          "pct_chg": 1.67,
+          "vol_ratio5": 1.04,
+          "close_pos": 0.82
         }
       ]
     }
