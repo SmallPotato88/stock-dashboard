@@ -453,6 +453,14 @@
       "avg_loss_pct": -1.949,
       "recent_samples": [
         {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-16",
+          "pct_chg": 1.07,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-15",
@@ -523,14 +531,6 @@
           "pct_chg": -2.1,
           "vol_ratio5": 0.78,
           "close_pos": 0.05
-        },
-        {
-          "code": "605318",
-          "name": "法狮龙",
-          "date": "2026-12-15",
-          "pct_chg": 1.52,
-          "vol_ratio5": 1.19,
-          "close_pos": 0.53
         }
       ]
     },
@@ -541,6 +541,30 @@
       "avg_win_pct": 2.037,
       "avg_loss_pct": -1.797,
       "recent_samples": [
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-16",
+          "pct_chg": -2.07,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-16",
+          "pct_chg": 0.49,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-16",
+          "pct_chg": -2.03,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "603799",
           "name": "华友钴业",
@@ -596,30 +620,6 @@
           "pct_chg": -1.65,
           "vol_ratio5": 0.77,
           "close_pos": 0.48
-        },
-        {
-          "code": "605566",
-          "name": "福莱蒽特",
-          "date": "2026-12-15",
-          "pct_chg": 1.67,
-          "vol_ratio5": 1.04,
-          "close_pos": 0.82
-        },
-        {
-          "code": "605399",
-          "name": "晨光新材",
-          "date": "2026-12-15",
-          "pct_chg": -0.21,
-          "vol_ratio5": 0.49,
-          "close_pos": 0.71
-        },
-        {
-          "code": "605366",
-          "name": "宏柏新材",
-          "date": "2026-12-15",
-          "pct_chg": -1.19,
-          "vol_ratio5": 0.89,
-          "close_pos": 0.85
         }
       ]
     }
