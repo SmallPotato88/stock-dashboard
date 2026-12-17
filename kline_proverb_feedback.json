@@ -450,21 +450,21 @@
       "avg_next_return_pct": -0.004,
       "win_rate_pct": 47.79,
       "avg_win_pct": 2.12,
-      "avg_loss_pct": -1.949,
+      "avg_loss_pct": -1.948,
       "recent_samples": [
         {
-          "code": "603019",
-          "name": "中科曙光",
+          "code": "000933",
+          "name": "神火股份",
           "date": "2026-12-17",
-          "pct_chg": 0.25,
+          "pct_chg": 1.08,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "603019",
+          "name": "中科曙光",
           "date": "2026-12-17",
-          "pct_chg": 2.12,
+          "pct_chg": -0.15,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +472,15 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-17",
-          "pct_chg": -0.73,
+          "pct_chg": -0.88,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-17",
+          "pct_chg": 1.45,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -523,14 +531,6 @@
           "pct_chg": 0.15,
           "vol_ratio5": 0.84,
           "close_pos": 0.48
-        },
-        {
-          "code": "605588",
-          "name": "冠石科技",
-          "date": "2026-12-16",
-          "pct_chg": 0.14,
-          "vol_ratio5": 0.69,
-          "close_pos": 0.38
         }
       ]
     },
@@ -545,7 +545,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-17",
-          "pct_chg": 2.12,
+          "pct_chg": 1.45,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
