@@ -456,15 +456,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-17",
-          "pct_chg": -0.67,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-17",
-          "pct_chg": 2.15,
+          "pct_chg": -0.9,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,23 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-17",
-          "pct_chg": -0.15,
+          "pct_chg": -0.31,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-17",
+          "pct_chg": 1.18,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-17",
+          "pct_chg": 2.12,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -523,14 +531,6 @@
           "pct_chg": 0.15,
           "vol_ratio5": 0.84,
           "close_pos": 0.48
-        },
-        {
-          "code": "605588",
-          "name": "冠石科技",
-          "date": "2026-12-16",
-          "pct_chg": 0.14,
-          "vol_ratio5": 0.69,
-          "close_pos": 0.38
         }
       ]
     },
@@ -542,26 +542,10 @@
       "avg_loss_pct": -1.795,
       "recent_samples": [
         {
-          "code": "002273",
-          "name": "水晶光电",
-          "date": "2026-12-17",
-          "pct_chg": 3.23,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-17",
-          "pct_chg": -0.54,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-17",
-          "pct_chg": 2.15,
+          "pct_chg": 2.12,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +604,22 @@
           "pct_chg": -0.53,
           "vol_ratio5": 0.59,
           "close_pos": 0.39
+        },
+        {
+          "code": "605365",
+          "name": "立达信",
+          "date": "2026-12-16",
+          "pct_chg": -1.3,
+          "vol_ratio5": 1.04,
+          "close_pos": 0.42
+        },
+        {
+          "code": "605333",
+          "name": "沪光股份",
+          "date": "2026-12-16",
+          "pct_chg": 0.06,
+          "vol_ratio5": 1.05,
+          "close_pos": 0.59
         }
       ]
     }
