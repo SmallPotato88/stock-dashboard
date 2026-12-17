@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:51:17",
+  "generated_at": "2026-12-17T12:56:11",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,7 +11,7 @@
     "latest_bar_date": "2026-12-16",
     "latest_indicator_date": "2026-12-16",
     "latest_signal_trade_date": "2026-12-16",
-    "dashboard_generated_at": "2026-12-17T12:46:14",
+    "dashboard_generated_at": "2026-12-17T12:51:19",
     "dashboard_trade_date": "2026-12-16",
     "dashboard_data_date": "2026-12-16",
     "realtime_snapshot_generated_at": "2026-12-17T11:21:38",
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-17T12:48:06",
+      "latest_fetched_at": "2026-12-17T12:53:09",
       "age_days": 0,
       "status": "ok"
     },
@@ -98,33 +98,33 @@
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 129,
+      "latency_ms": 31,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 211,
+      "latency_ms": 182,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
-      "ok": false,
-      "status": null,
-      "latency_ms": 15326,
-      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
+      "ok": true,
+      "status": 200,
+      "latency_ms": 8822,
+      "bytes_sampled": 512
     }
   },
   "publish": {
     "github_pages": {
-      "ok": false,
-      "status": null,
-      "latency_ms": 15326,
-      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
+      "ok": true,
+      "status": 200,
+      "latency_ms": 8822,
+      "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "8911b9c1ea843ce18a2375e8491328d88ada8dec",
+      "head": "fced627f742ab090e84fa991493182f3b9cc9e69",
       "error": ""
     },
     "gitee_repo_head": {
@@ -174,12 +174,7 @@
     {
       "level": "P2",
       "item": "部分外部源探针失败",
-      "detail": "eastmoney_push2,dashboard_github_pages"
-    },
-    {
-      "level": "P1",
-      "item": "GitHub Pages 数据不可访问",
-      "detail": "{'ok': False, 'status': None, 'latency_ms': 15326, 'error': \"URLError(ConnectionResetError(104, 'Connection reset by peer'))\"}"
+      "detail": "eastmoney_push2"
     }
   ]
 }
