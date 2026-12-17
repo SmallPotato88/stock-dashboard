@@ -453,10 +453,10 @@
       "avg_loss_pct": -1.949,
       "recent_samples": [
         {
-          "code": "002460",
-          "name": "赣锋锂业",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-17",
-          "pct_chg": -0.88,
+          "pct_chg": 2.12,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,7 +464,23 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-17",
-          "pct_chg": -0.06,
+          "pct_chg": -0.21,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-17",
+          "pct_chg": 0.42,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-17",
+          "pct_chg": -0.88,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -515,22 +531,6 @@
           "pct_chg": 0.15,
           "vol_ratio5": 0.84,
           "close_pos": 0.48
-        },
-        {
-          "code": "605588",
-          "name": "冠石科技",
-          "date": "2026-12-16",
-          "pct_chg": 0.14,
-          "vol_ratio5": 0.69,
-          "close_pos": 0.38
-        },
-        {
-          "code": "605555",
-          "name": "德昌股份",
-          "date": "2026-12-16",
-          "pct_chg": 1.17,
-          "vol_ratio5": 2.76,
-          "close_pos": 0.25
         }
       ]
     },
@@ -542,10 +542,10 @@
       "avg_loss_pct": -1.795,
       "recent_samples": [
         {
-          "code": "002273",
-          "name": "水晶光电",
+          "code": "002851",
+          "name": "麦格米特",
           "date": "2026-12-17",
-          "pct_chg": 3.14,
+          "pct_chg": 2.12,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -553,15 +553,15 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-17",
-          "pct_chg": 0.49,
+          "pct_chg": 0.52,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "002273",
+          "name": "水晶光电",
           "date": "2026-12-17",
-          "pct_chg": 2.65,
+          "pct_chg": 3.23,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
