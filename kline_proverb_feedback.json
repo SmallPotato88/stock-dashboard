@@ -456,15 +456,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-18",
-          "pct_chg": -0.35,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-18",
-          "pct_chg": 0.88,
+          "pct_chg": -0.53,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": 0.33,
           "vol_ratio5": 0.96,
           "close_pos": 0.11
+        },
+        {
+          "code": "605588",
+          "name": "冠石科技",
+          "date": "2026-12-17",
+          "pct_chg": 0.37,
+          "vol_ratio5": 0.53,
+          "close_pos": 0.23
         }
       ]
     },
@@ -545,7 +545,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-18",
-          "pct_chg": 0.23,
+          "pct_chg": 0.19,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
