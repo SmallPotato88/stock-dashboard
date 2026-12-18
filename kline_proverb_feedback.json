@@ -3,7 +3,7 @@
     "长阳放量": {
       "sample_count": 122896,
       "avg_next_return_pct": 0.296,
-      "win_rate_pct": 46.69,
+      "win_rate_pct": 46.7,
       "avg_win_pct": 3.606,
       "avg_loss_pct": -2.603,
       "recent_samples": [
@@ -448,10 +448,18 @@
     "上影线长": {
       "sample_count": 807038,
       "avg_next_return_pct": -0.004,
-      "win_rate_pct": 47.78,
+      "win_rate_pct": 47.79,
       "avg_win_pct": 2.119,
       "avg_loss_pct": -1.947,
       "recent_samples": [
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-18",
+          "pct_chg": 0.33,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "603019",
           "name": "中科曙光",
@@ -523,14 +531,6 @@
           "pct_chg": 0.37,
           "vol_ratio5": 0.53,
           "close_pos": 0.23
-        },
-        {
-          "code": "605580",
-          "name": "恒盛能源",
-          "date": "2026-12-17",
-          "pct_chg": -0.14,
-          "vol_ratio5": 0.8,
-          "close_pos": 0.2
         }
       ]
     },
@@ -541,6 +541,38 @@
       "avg_win_pct": 2.036,
       "avg_loss_pct": -1.794,
       "recent_samples": [
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-18",
+          "pct_chg": 1.62,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-18",
+          "pct_chg": 0.3,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-18",
+          "pct_chg": 0.33,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-18",
+          "pct_chg": 0.79,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "603799",
           "name": "华友钴业",
@@ -588,38 +620,6 @@
           "pct_chg": 0.9,
           "vol_ratio5": 0.96,
           "close_pos": 0.67
-        },
-        {
-          "code": "605339",
-          "name": "南侨食品",
-          "date": "2026-12-17",
-          "pct_chg": 0.08,
-          "vol_ratio5": 0.61,
-          "close_pos": 0.53
-        },
-        {
-          "code": "605318",
-          "name": "法狮龙",
-          "date": "2026-12-17",
-          "pct_chg": 1.1,
-          "vol_ratio5": 0.93,
-          "close_pos": 0.99
-        },
-        {
-          "code": "605266",
-          "name": "健之佳",
-          "date": "2026-12-17",
-          "pct_chg": 0.33,
-          "vol_ratio5": 0.8,
-          "close_pos": 0.52
-        },
-        {
-          "code": "605259",
-          "name": "绿田机械",
-          "date": "2026-12-17",
-          "pct_chg": 0.75,
-          "vol_ratio5": 0.53,
-          "close_pos": 0.5
         }
       ]
     }
