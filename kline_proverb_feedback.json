@@ -453,6 +453,22 @@
       "avg_loss_pct": -1.946,
       "recent_samples": [
         {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-21",
+          "pct_chg": 1.8,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-21",
+          "pct_chg": 0.24,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-18",
@@ -515,22 +531,6 @@
           "pct_chg": -0.34,
           "vol_ratio5": 0.73,
           "close_pos": 0.57
-        },
-        {
-          "code": "605339",
-          "name": "南侨食品",
-          "date": "2026-12-18",
-          "pct_chg": 0.66,
-          "vol_ratio5": 0.95,
-          "close_pos": 0.44
-        },
-        {
-          "code": "605338",
-          "name": "巴比食品",
-          "date": "2026-12-18",
-          "pct_chg": 0.35,
-          "vol_ratio5": 0.52,
-          "close_pos": 0.6
         }
       ]
     },
@@ -541,6 +541,38 @@
       "avg_win_pct": 2.036,
       "avg_loss_pct": -1.793,
       "recent_samples": [
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-21",
+          "pct_chg": 0.3,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-21",
+          "pct_chg": 0.24,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-21",
+          "pct_chg": 1.38,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-21",
+          "pct_chg": 0.19,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "000933",
           "name": "神火股份",
@@ -588,38 +620,6 @@
           "pct_chg": -0.16,
           "vol_ratio5": 0.73,
           "close_pos": 0.38
-        },
-        {
-          "code": "605259",
-          "name": "绿田机械",
-          "date": "2026-12-18",
-          "pct_chg": -0.06,
-          "vol_ratio5": 0.65,
-          "close_pos": 0.61
-        },
-        {
-          "code": "605183",
-          "name": "确成股份",
-          "date": "2026-12-18",
-          "pct_chg": 0.78,
-          "vol_ratio5": 0.54,
-          "close_pos": 0.4
-        },
-        {
-          "code": "605151",
-          "name": "西上海",
-          "date": "2026-12-18",
-          "pct_chg": -0.48,
-          "vol_ratio5": 0.93,
-          "close_pos": 0.41
-        },
-        {
-          "code": "605007",
-          "name": "五洲特纸",
-          "date": "2026-12-18",
-          "pct_chg": 0.35,
-          "vol_ratio5": 0.82,
-          "close_pos": 0.62
         }
       ]
     }
