@@ -453,10 +453,34 @@
       "avg_loss_pct": -1.946,
       "recent_samples": [
         {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-21",
+          "pct_chg": 0.95,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-21",
+          "pct_chg": 0.21,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-21",
-          "pct_chg": -0.05,
+          "pct_chg": -0.37,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-21",
+          "pct_chg": 0.07,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -507,30 +531,6 @@
           "pct_chg": 0.14,
           "vol_ratio5": 0.65,
           "close_pos": 0.35
-        },
-        {
-          "code": "605388",
-          "name": "均瑶健康",
-          "date": "2026-12-18",
-          "pct_chg": -1.72,
-          "vol_ratio5": 0.6,
-          "close_pos": 0.08
-        },
-        {
-          "code": "605368",
-          "name": "蓝天燃气",
-          "date": "2026-12-18",
-          "pct_chg": -0.34,
-          "vol_ratio5": 0.73,
-          "close_pos": 0.57
-        },
-        {
-          "code": "605339",
-          "name": "南侨食品",
-          "date": "2026-12-18",
-          "pct_chg": 0.66,
-          "vol_ratio5": 0.95,
-          "close_pos": 0.44
         }
       ]
     },
@@ -542,26 +542,18 @@
       "avg_loss_pct": -1.793,
       "recent_samples": [
         {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-21",
-          "pct_chg": 0.27,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-21",
-          "pct_chg": -0.28,
+          "pct_chg": 0.0,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "000988",
-          "name": "华工科技",
+          "code": "603799",
+          "name": "华友钴业",
           "date": "2026-12-21",
-          "pct_chg": 0.6,
+          "pct_chg": 0.18,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +612,14 @@
           "pct_chg": -0.06,
           "vol_ratio5": 0.65,
           "close_pos": 0.61
+        },
+        {
+          "code": "605183",
+          "name": "确成股份",
+          "date": "2026-12-18",
+          "pct_chg": 0.78,
+          "vol_ratio5": 0.54,
+          "close_pos": 0.4
         }
       ]
     }
