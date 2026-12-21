@@ -456,7 +456,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-21",
-          "pct_chg": 0.0,
+          "pct_chg": -0.05,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -542,22 +542,6 @@
       "avg_loss_pct": -1.793,
       "recent_samples": [
         {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-21",
-          "pct_chg": 0.55,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-21",
-          "pct_chg": 0.0,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-21",
@@ -566,10 +550,18 @@
           "close_pos": 0.0
         },
         {
-          "code": "002851",
-          "name": "麦格米特",
+          "code": "601021",
+          "name": "春秋航空",
           "date": "2026-12-21",
-          "pct_chg": 1.41,
+          "pct_chg": -0.28,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-21",
+          "pct_chg": 0.6,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +612,14 @@
           "pct_chg": -0.16,
           "vol_ratio5": 0.73,
           "close_pos": 0.38
+        },
+        {
+          "code": "605259",
+          "name": "绿田机械",
+          "date": "2026-12-18",
+          "pct_chg": -0.06,
+          "vol_ratio5": 0.65,
+          "close_pos": 0.61
         }
       ]
     }
