@@ -446,7 +446,7 @@
       ]
     },
     "上影线长": {
-      "sample_count": 808711,
+      "sample_count": 808712,
       "avg_next_return_pct": -0.005,
       "win_rate_pct": 47.76,
       "avg_win_pct": 2.118,
@@ -535,7 +535,7 @@
       ]
     },
     "下影线长": {
-      "sample_count": 683014,
+      "sample_count": 683015,
       "avg_next_return_pct": -0.041,
       "win_rate_pct": 45.76,
       "avg_win_pct": 2.036,
