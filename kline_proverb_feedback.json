@@ -453,6 +453,14 @@
       "avg_loss_pct": -1.945,
       "recent_samples": [
         {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-22",
+          "pct_chg": 0.31,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-21",
@@ -523,14 +531,6 @@
           "pct_chg": 0.78,
           "vol_ratio5": 0.73,
           "close_pos": 0.5
-        },
-        {
-          "code": "605376",
-          "name": "博迁新材",
-          "date": "2026-12-21",
-          "pct_chg": 0.99,
-          "vol_ratio5": 0.96,
-          "close_pos": 0.32
         }
       ]
     },
@@ -541,6 +541,38 @@
       "avg_win_pct": 2.036,
       "avg_loss_pct": -1.793,
       "recent_samples": [
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-22",
+          "pct_chg": -0.28,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-22",
+          "pct_chg": -0.98,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-22",
+          "pct_chg": -1.52,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-22",
+          "pct_chg": 0.31,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "601021",
           "name": "春秋航空",
@@ -588,38 +620,6 @@
           "pct_chg": 0.34,
           "vol_ratio5": 0.58,
           "close_pos": 0.8
-        },
-        {
-          "code": "605339",
-          "name": "南侨食品",
-          "date": "2026-12-21",
-          "pct_chg": 0.82,
-          "vol_ratio5": 0.81,
-          "close_pos": 0.95
-        },
-        {
-          "code": "605338",
-          "name": "巴比食品",
-          "date": "2026-12-21",
-          "pct_chg": -0.84,
-          "vol_ratio5": 0.77,
-          "close_pos": 0.69
-        },
-        {
-          "code": "605337",
-          "name": "李子园",
-          "date": "2026-12-21",
-          "pct_chg": 0.61,
-          "vol_ratio5": 0.59,
-          "close_pos": 0.93
-        },
-        {
-          "code": "605298",
-          "name": "必得科技",
-          "date": "2026-12-21",
-          "pct_chg": 0.22,
-          "vol_ratio5": 0.82,
-          "close_pos": 0.69
         }
       ]
     }
