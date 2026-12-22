@@ -456,15 +456,7 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-22",
-          "pct_chg": 0.86,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-22",
-          "pct_chg": 0.35,
+          "pct_chg": 0.8,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,15 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-22",
-          "pct_chg": 0.96,
+          "pct_chg": 0.57,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-22",
+          "pct_chg": 0.09,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
