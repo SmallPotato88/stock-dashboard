@@ -456,15 +456,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-23",
-          "pct_chg": -0.59,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-23",
-          "pct_chg": 0.77,
+          "pct_chg": -0.71,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-23",
-          "pct_chg": -0.7,
+          "pct_chg": -0.4,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -480,7 +472,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-23",
-          "pct_chg": 0.7,
+          "pct_chg": 0.56,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": -2.7,
           "vol_ratio5": 0.92,
           "close_pos": 0.05
+        },
+        {
+          "code": "605567",
+          "name": "春雪食品",
+          "date": "2026-12-22",
+          "pct_chg": -0.39,
+          "vol_ratio5": 0.75,
+          "close_pos": 0.29
         }
       ]
     },
@@ -542,18 +542,18 @@
       "avg_loss_pct": -1.793,
       "recent_samples": [
         {
-          "code": "002460",
-          "name": "赣锋锂业",
+          "code": "000988",
+          "name": "华工科技",
           "date": "2026-12-23",
-          "pct_chg": -0.59,
+          "pct_chg": -0.81,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
         {
-          "code": "601021",
-          "name": "春秋航空",
+          "code": "002460",
+          "name": "赣锋锂业",
           "date": "2026-12-23",
-          "pct_chg": -0.3,
+          "pct_chg": -0.71,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +561,15 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-23",
-          "pct_chg": -1.04,
+          "pct_chg": -0.98,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-23",
+          "pct_chg": -0.35,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": 0.54,
           "vol_ratio5": 0.76,
           "close_pos": 0.54
-        },
-        {
-          "code": "605098",
-          "name": "行动教育",
-          "date": "2026-12-22",
-          "pct_chg": 0.94,
-          "vol_ratio5": 0.79,
-          "close_pos": 0.5
         }
       ]
     }
