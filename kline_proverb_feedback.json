@@ -453,10 +453,18 @@
       "avg_loss_pct": -1.945,
       "recent_samples": [
         {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-23",
+          "pct_chg": -1.21,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-23",
-          "pct_chg": -0.63,
+          "pct_chg": -0.54,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,7 +472,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-23",
-          "pct_chg": 0.19,
+          "pct_chg": 0.0,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,15 +480,7 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-23",
-          "pct_chg": -0.2,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-23",
-          "pct_chg": -1.27,
+          "pct_chg": -0.09,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -488,7 +488,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-23",
-          "pct_chg": -2.03,
+          "pct_chg": -1.93,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,7 +545,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-23",
-          "pct_chg": -0.63,
+          "pct_chg": -0.54,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
