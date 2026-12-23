@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:56:16",
+  "generated_at": "2026-12-23T09:16:21",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,17 +11,17 @@
     "latest_bar_date": "2026-12-22",
     "latest_indicator_date": "2026-12-22",
     "latest_signal_trade_date": "2026-12-22",
-    "dashboard_generated_at": "2026-12-22T15:51:09",
+    "dashboard_generated_at": "2026-12-23T09:02:07",
     "dashboard_trade_date": "2026-12-22",
     "dashboard_data_date": "2026-12-22",
-    "realtime_snapshot_generated_at": "2026-12-22T15:51:09",
+    "realtime_snapshot_generated_at": "2026-12-23T09:02:13",
     "stock_detail_count": 112,
     "watchlist_count": 9,
-    "main_non_st": 3119,
+    "main_non_st": 3118,
     "main_non_st_latest_bar": 3051,
     "main_non_st_latest_indicator": 3051,
-    "bar_coverage_pct": 97.82,
-    "indicator_coverage_pct": 97.82
+    "bar_coverage_pct": 97.85,
+    "indicator_coverage_pct": 97.85
   },
   "db_sources": [
     {
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-22T14:58:04",
+      "latest_fetched_at": "2026-12-23T09:11:08",
       "age_days": 0,
       "status": "ok"
     },
@@ -39,7 +39,7 @@
       "table": "baidu_kline_enrichment",
       "rows": 3,
       "latest_fetched_at": "2026-05-22 16:18:42",
-      "age_days": 214,
+      "age_days": 215,
       "status": "warn"
     },
     {
@@ -48,7 +48,7 @@
       "table": "stock_risk_enrichment",
       "rows": 97,
       "latest_fetched_at": "2026-05-27 06:46:46",
-      "age_days": 209,
+      "age_days": 210,
       "status": "warn"
     },
     {
@@ -57,7 +57,7 @@
       "table": "stock_news_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 75,
+      "age_days": 76,
       "status": "warn"
     },
     {
@@ -66,7 +66,7 @@
       "table": "stock_moneyflow_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 75,
+      "age_days": 76,
       "status": "warn"
     },
     {
@@ -75,7 +75,7 @@
       "table": "stock_research_enrichment",
       "rows": 26,
       "latest_fetched_at": "2026-10-08 07:21:54",
-      "age_days": 75,
+      "age_days": 76,
       "status": "warn"
     },
     {
@@ -84,7 +84,7 @@
       "table": "market_signal_enrichment",
       "rows": 1,
       "latest_fetched_at": "2026-05-27 06:46:47",
-      "age_days": 209,
+      "age_days": 210,
       "status": "warn"
     }
   ],
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 102,
-      "bytes_sampled": 466
+      "latency_ms": 118,
+      "bytes_sampled": 399
     },
     "eastmoney_push2": {
-      "ok": true,
-      "status": 200,
-      "latency_ms": 40,
-      "bytes_sampled": 127
+      "ok": false,
+      "status": null,
+      "latency_ms": 33,
+      "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 152,
+      "latency_ms": 200,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 15750,
+      "latency_ms": 4705,
       "bytes_sampled": 512
     }
   },
@@ -118,19 +118,19 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 15750,
+      "latency_ms": 4705,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "f4556e5508b595d758e66555ce0232ba707d8731",
+      "head": "26c0ceecd5a1a874a2f7b06a8705f8f4373a1d5b",
       "error": ""
     },
     "gitee_repo_head": {
       "ok": true,
       "remote": "gitee",
-      "head": "2f1d5ea414d61d88c0639bc4271e7f9149fcb80f",
+      "head": "877994ef83cddab0a9b6e795a1f252366736b8fc",
       "error": ""
     }
   },
@@ -138,7 +138,7 @@
     "status": "warn",
     "latest_bar_date": "2026-12-22",
     "latest_indicator_date": "2026-12-22",
-    "main_non_st_indicator_coverage_pct": 97.82
+    "main_non_st_indicator_coverage_pct": 97.85
   },
   "governance": {
     "canonical_fields": [
@@ -164,12 +164,17 @@
     {
       "level": "P1",
       "item": "主板非ST指标覆盖不足",
-      "detail": "97.82%"
+      "detail": "97.85%"
     },
     {
       "level": "P2",
       "item": "部分数据源入库新鲜度偏弱",
       "detail": "baidu_kline_fallback,eastmoney_risk_datacenter,eastmoney_news_cninfo,eastmoney_moneyflow,research_eps,market_signal_news"
+    },
+    {
+      "level": "P2",
+      "item": "部分外部源探针失败",
+      "detail": "eastmoney_push2"
     }
   ]
 }
