@@ -456,15 +456,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-23",
-          "pct_chg": -0.84,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-23",
-          "pct_chg": -0.26,
+          "pct_chg": -1.06,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,7 @@
           "code": "002851",
           "name": "麦格米特",
           "date": "2026-12-23",
-          "pct_chg": -0.54,
+          "pct_chg": 0.02,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": -0.39,
           "vol_ratio5": 0.75,
           "close_pos": 0.29
+        },
+        {
+          "code": "605555",
+          "name": "德昌股份",
+          "date": "2026-12-22",
+          "pct_chg": -1.08,
+          "vol_ratio5": 0.55,
+          "close_pos": 0.06
         }
       ]
     },
@@ -542,18 +542,10 @@
       "avg_loss_pct": -1.793,
       "recent_samples": [
         {
-          "code": "601021",
-          "name": "春秋航空",
+          "code": "002273",
+          "name": "水晶光电",
           "date": "2026-12-23",
-          "pct_chg": -0.84,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-23",
-          "pct_chg": -0.26,
+          "pct_chg": -0.97,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -561,7 +553,15 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-23",
-          "pct_chg": 0.15,
+          "pct_chg": 0.22,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-23",
+          "pct_chg": -0.65,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -569,7 +569,15 @@
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-23",
-          "pct_chg": -0.62,
+          "pct_chg": -0.3,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-23",
+          "pct_chg": 0.21,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -612,14 +620,6 @@
           "pct_chg": -1.87,
           "vol_ratio5": 0.76,
           "close_pos": 0.49
-        },
-        {
-          "code": "605122",
-          "name": "四方新材",
-          "date": "2026-12-22",
-          "pct_chg": 0.54,
-          "vol_ratio5": 0.76,
-          "close_pos": 0.54
         }
       ]
     }
