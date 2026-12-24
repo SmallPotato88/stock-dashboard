@@ -453,6 +453,22 @@
       "avg_loss_pct": -1.946,
       "recent_samples": [
         {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-24",
+          "pct_chg": 1.29,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-24",
+          "pct_chg": 1.46,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-23",
@@ -515,22 +531,6 @@
           "pct_chg": -1.59,
           "vol_ratio5": 1.5,
           "close_pos": 0.08
-        },
-        {
-          "code": "605555",
-          "name": "德昌股份",
-          "date": "2026-12-23",
-          "pct_chg": -1.6,
-          "vol_ratio5": 0.61,
-          "close_pos": 0.17
-        },
-        {
-          "code": "605507",
-          "name": "国邦医药",
-          "date": "2026-12-23",
-          "pct_chg": 0.31,
-          "vol_ratio5": 0.78,
-          "close_pos": 0.37
         }
       ]
     },
@@ -541,6 +541,30 @@
       "avg_win_pct": 2.035,
       "avg_loss_pct": -1.793,
       "recent_samples": [
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-24",
+          "pct_chg": -0.24,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-24",
+          "pct_chg": 0.43,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-24",
+          "pct_chg": 1.29,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "605499",
           "name": "东鹏饮料",
@@ -596,30 +620,6 @@
           "pct_chg": -1.42,
           "vol_ratio5": 0.93,
           "close_pos": 0.48
-        },
-        {
-          "code": "605098",
-          "name": "行动教育",
-          "date": "2026-12-23",
-          "pct_chg": 0.03,
-          "vol_ratio5": 0.69,
-          "close_pos": 0.5
-        },
-        {
-          "code": "605055",
-          "name": "迎丰股份",
-          "date": "2026-12-23",
-          "pct_chg": 0.0,
-          "vol_ratio5": 1.08,
-          "close_pos": 0.4
-        },
-        {
-          "code": "605007",
-          "name": "五洲特纸",
-          "date": "2026-12-23",
-          "pct_chg": -0.97,
-          "vol_ratio5": 0.92,
-          "close_pos": 0.41
         }
       ]
     }
