@@ -179,9 +179,9 @@
       ]
     },
     "缩量回调": {
-      "sample_count": 106744,
+      "sample_count": 106745,
       "avg_next_return_pct": -0.057,
-      "win_rate_pct": 46.22,
+      "win_rate_pct": 46.21,
       "avg_win_pct": 1.938,
       "avg_loss_pct": -1.772,
       "recent_samples": [
@@ -446,12 +446,44 @@
       ]
     },
     "上影线长": {
-      "sample_count": 812487,
+      "sample_count": 812491,
       "avg_next_return_pct": -0.005,
       "win_rate_pct": 47.75,
       "avg_win_pct": 2.118,
       "avg_loss_pct": -1.946,
       "recent_samples": [
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "date": "2026-12-25",
+          "pct_chg": 1.4,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-25",
+          "pct_chg": 0.08,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-25",
+          "pct_chg": 2.21,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-25",
+          "pct_chg": 0.33,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "601127",
           "name": "赛力斯",
@@ -499,48 +531,32 @@
           "pct_chg": 0.7,
           "vol_ratio5": 0.82,
           "close_pos": 0.58
-        },
-        {
-          "code": "605577",
-          "name": "龙版传媒",
-          "date": "2026-12-24",
-          "pct_chg": 1.6,
-          "vol_ratio5": 0.93,
-          "close_pos": 0.52
-        },
-        {
-          "code": "605566",
-          "name": "福莱蒽特",
-          "date": "2026-12-24",
-          "pct_chg": 1.08,
-          "vol_ratio5": 0.86,
-          "close_pos": 0.3
-        },
-        {
-          "code": "605500",
-          "name": "森林包装",
-          "date": "2026-12-24",
-          "pct_chg": -0.85,
-          "vol_ratio5": 0.92,
-          "close_pos": 0.19
-        },
-        {
-          "code": "605488",
-          "name": "福莱新材",
-          "date": "2026-12-24",
-          "pct_chg": 2.55,
-          "vol_ratio5": 0.81,
-          "close_pos": 0.51
         }
       ]
     },
     "下影线长": {
-      "sample_count": 684803,
+      "sample_count": 684805,
       "avg_next_return_pct": -0.042,
       "win_rate_pct": 45.74,
       "avg_win_pct": 2.035,
       "avg_loss_pct": -1.793,
       "recent_samples": [
+        {
+          "code": "603019",
+          "name": "中科曙光",
+          "date": "2026-12-25",
+          "pct_chg": 0.27,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-25",
+          "pct_chg": -0.72,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "603799",
           "name": "华友钴业",
@@ -604,22 +620,6 @@
           "pct_chg": -0.83,
           "vol_ratio5": 0.65,
           "close_pos": 0.52
-        },
-        {
-          "code": "605337",
-          "name": "李子园",
-          "date": "2026-12-24",
-          "pct_chg": -0.98,
-          "vol_ratio5": 0.83,
-          "close_pos": 0.42
-        },
-        {
-          "code": "605319",
-          "name": "无锡振华",
-          "date": "2026-12-24",
-          "pct_chg": 0.06,
-          "vol_ratio5": 0.64,
-          "close_pos": 0.36
         }
       ]
     }
