@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:21:13",
+  "generated_at": "2026-12-25T09:31:06",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-24",
     "latest_indicator_date": "2026-12-24",
     "latest_signal_trade_date": "2026-12-24",
-    "dashboard_generated_at": "2026-12-25T09:16:09",
+    "dashboard_generated_at": "2026-12-25T09:21:15",
     "dashboard_trade_date": "2026-12-24",
     "dashboard_data_date": "2026-12-24",
-    "realtime_snapshot_generated_at": "2026-12-25T09:16:18",
+    "realtime_snapshot_generated_at": "2026-12-25T09:21:24",
     "stock_detail_count": 110,
     "watchlist_count": 9,
     "main_non_st": 3117,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-25T09:18:06",
+      "latest_fetched_at": "2026-12-25T09:28:44",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,13 +92,13 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 119,
-      "bytes_sampled": 400
+      "latency_ms": 118,
+      "bytes_sampled": 461
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 29,
+      "latency_ms": 35,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
@@ -110,7 +110,7 @@
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 9977,
+      "latency_ms": 3511,
       "bytes_sampled": 512
     }
   },
@@ -118,13 +118,13 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 9977,
+      "latency_ms": 3511,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "323daa6c30e639f71a4693a20cd87370e5e55c4c",
+      "head": "1451b17ec1ece8c021ece9be93dd42b51600e9eb",
       "error": ""
     },
     "gitee_repo_head": {
