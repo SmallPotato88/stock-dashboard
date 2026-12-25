@@ -456,7 +456,7 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-25",
-          "pct_chg": -0.87,
+          "pct_chg": -0.82,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -464,15 +464,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-25",
-          "pct_chg": -0.36,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-25",
-          "pct_chg": -0.09,
+          "pct_chg": -0.72,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -480,7 +472,15 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-25",
-          "pct_chg": -1.19,
+          "pct_chg": -1.18,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "603799",
+          "name": "华友钴业",
+          "date": "2026-12-25",
+          "pct_chg": -0.27,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
