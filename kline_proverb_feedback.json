@@ -453,46 +453,6 @@
       "avg_loss_pct": -1.949,
       "recent_samples": [
         {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-12-28",
-          "pct_chg": -0.92,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002460",
-          "name": "赣锋锂业",
-          "date": "2026-12-28",
-          "pct_chg": -0.94,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603019",
-          "name": "中科曙光",
-          "date": "2026-12-28",
-          "pct_chg": -1.67,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-28",
-          "pct_chg": -0.73,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-28",
-          "pct_chg": -0.24,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-25",
@@ -531,6 +491,46 @@
           "pct_chg": -0.92,
           "vol_ratio5": 0.88,
           "close_pos": 0.26
+        },
+        {
+          "code": "605599",
+          "name": "菜百股份",
+          "date": "2026-12-25",
+          "pct_chg": -1.89,
+          "vol_ratio5": 1.51,
+          "close_pos": 0.14
+        },
+        {
+          "code": "605589",
+          "name": "圣泉集团",
+          "date": "2026-12-25",
+          "pct_chg": -2.25,
+          "vol_ratio5": 0.82,
+          "close_pos": 0.09
+        },
+        {
+          "code": "605499",
+          "name": "东鹏饮料",
+          "date": "2026-12-25",
+          "pct_chg": 0.85,
+          "vol_ratio5": 0.66,
+          "close_pos": 0.65
+        },
+        {
+          "code": "605365",
+          "name": "立达信",
+          "date": "2026-12-25",
+          "pct_chg": -0.84,
+          "vol_ratio5": 1.25,
+          "close_pos": 0.37
+        },
+        {
+          "code": "605368",
+          "name": "蓝天燃气",
+          "date": "2026-12-25",
+          "pct_chg": -0.69,
+          "vol_ratio5": 0.93,
+          "close_pos": 0.18
         }
       ]
     },
