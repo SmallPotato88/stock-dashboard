@@ -92,7 +92,7 @@
     "长阴放量": {
       "sample_count": 52467,
       "avg_next_return_pct": -0.111,
-      "win_rate_pct": 49.65,
+      "win_rate_pct": 49.66,
       "avg_win_pct": 2.689,
       "avg_loss_pct": -2.874,
       "recent_samples": [
