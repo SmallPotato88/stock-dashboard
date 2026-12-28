@@ -461,18 +461,18 @@
           "close_pos": 0.0
         },
         {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-28",
-          "pct_chg": -0.92,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-28",
           "pct_chg": 0.15,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-28",
+          "pct_chg": -0.92,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
