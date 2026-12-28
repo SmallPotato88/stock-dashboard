@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:51:35",
+  "generated_at": "2026-12-28T14:46:27",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -10,11 +10,11 @@
   "freshness": {
     "latest_bar_date": "2026-12-25",
     "latest_indicator_date": "2026-12-25",
-    "latest_signal_trade_date": "2026-12-25",
-    "dashboard_generated_at": "2026-12-28T13:46:28",
+    "latest_signal_trade_date": "2026-12-28",
+    "dashboard_generated_at": "2026-12-28T14:26:49",
     "dashboard_trade_date": "2026-12-25",
     "dashboard_data_date": "2026-12-25",
-    "realtime_snapshot_generated_at": "2026-12-28T13:46:37",
+    "realtime_snapshot_generated_at": "2026-12-28T14:26:58",
     "stock_detail_count": 113,
     "watchlist_count": 9,
     "main_non_st": 3118,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-28T13:48:26",
+      "latest_fetched_at": "2026-12-28T14:42:46",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,45 +92,45 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 115,
-      "bytes_sampled": 469
+      "latency_ms": 113,
+      "bytes_sampled": 468
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 151,
+      "latency_ms": 32,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 55,
+      "latency_ms": 76,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": false,
       "status": null,
-      "latency_ms": 16318,
-      "error": "URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))"
+      "latency_ms": 7786,
+      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
     }
   },
   "publish": {
     "github_pages": {
       "ok": false,
       "status": null,
-      "latency_ms": 16318,
-      "error": "URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))"
+      "latency_ms": 7786,
+      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "74bada6e0b1f4b73d12fa3c777f5f15792fa2ca5",
+      "head": "c44202ca583993f7f7c047ff3754a32d10267e27",
       "error": ""
     },
     "gitee_repo_head": {
       "ok": true,
       "remote": "gitee",
-      "head": "f15033d3d550908e03bdcbac51a451803574c9ec",
+      "head": "0371f60d903d99e5e4eaaf246ea39e10f9af2472",
       "error": ""
     }
   },
@@ -179,7 +179,7 @@
     {
       "level": "P1",
       "item": "GitHub Pages 数据不可访问",
-      "detail": "{'ok': False, 'status': None, 'latency_ms': 16318, 'error': \"URLError(TimeoutError('_ssl.c:999: The handshake operation timed out'))\"}"
+      "detail": "{'ok': False, 'status': None, 'latency_ms': 7786, 'error': \"URLError(ConnectionResetError(104, 'Connection reset by peer'))\"}"
     }
   ]
 }
