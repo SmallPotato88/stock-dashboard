@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:21:21",
+  "generated_at": "2026-12-28T13:46:26",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-25",
     "latest_indicator_date": "2026-12-25",
     "latest_signal_trade_date": "2026-12-25",
-    "dashboard_generated_at": "2026-12-28T13:12:13",
+    "dashboard_generated_at": "2026-12-28T13:26:44",
     "dashboard_trade_date": "2026-12-25",
     "dashboard_data_date": "2026-12-25",
-    "realtime_snapshot_generated_at": "2026-12-28T13:12:22",
+    "realtime_snapshot_generated_at": "2026-12-28T13:26:53",
     "stock_detail_count": 113,
     "watchlist_count": 9,
     "main_non_st": 3118,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-28T13:18:04",
+      "latest_fetched_at": "2026-12-28T13:40:19",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 115,
+      "latency_ms": 107,
       "bytes_sampled": 469
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 140,
+      "latency_ms": 145,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 56,
+      "latency_ms": 121,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 5736,
+      "latency_ms": 9104,
       "bytes_sampled": 512
     }
   },
@@ -118,19 +118,19 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 5736,
+      "latency_ms": 9104,
       "bytes_sampled": 512
     },
     "github_repo_head": {
       "ok": true,
       "remote": "origin",
-      "head": "8344b85e52c61b4366299de5debfbc6aac65dede",
+      "head": "4a15dfc2bb306735710a5ebb859fd6652f0d6f6b",
       "error": ""
     },
     "gitee_repo_head": {
       "ok": true,
       "remote": "gitee",
-      "head": "cb9d0a01a647b1ebc83f3b9b0e121ef3ac6fd924",
+      "head": "f15033d3d550908e03bdcbac51a451803574c9ec",
       "error": ""
     }
   },
