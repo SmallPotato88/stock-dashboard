@@ -456,15 +456,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-28",
-          "pct_chg": -0.54,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "date": "2026-12-28",
-          "pct_chg": -0.68,
+          "pct_chg": -0.26,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": 0.85,
           "vol_ratio5": 0.66,
           "close_pos": 0.65
+        },
+        {
+          "code": "605365",
+          "name": "立达信",
+          "date": "2026-12-25",
+          "pct_chg": -0.84,
+          "vol_ratio5": 1.25,
+          "close_pos": 0.37
         }
       ]
     },
@@ -542,8 +542,32 @@
       "avg_loss_pct": -1.797,
       "recent_samples": [
         {
+          "code": "002273",
+          "name": "水晶光电",
+          "date": "2026-12-28",
+          "pct_chg": -0.63,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601127",
+          "name": "赛力斯",
+          "date": "2026-12-28",
+          "pct_chg": -0.94,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "603019",
           "name": "中科曙光",
+          "date": "2026-12-28",
+          "pct_chg": -0.62,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
           "date": "2026-12-28",
           "pct_chg": -0.26,
           "vol_ratio5": 0.0,
@@ -596,30 +620,6 @@
           "pct_chg": 0.58,
           "vol_ratio5": 0.93,
           "close_pos": 0.41
-        },
-        {
-          "code": "605080",
-          "name": "浙江自然",
-          "date": "2026-12-25",
-          "pct_chg": -1.81,
-          "vol_ratio5": 0.97,
-          "close_pos": 0.35
-        },
-        {
-          "code": "605003",
-          "name": "众望布艺",
-          "date": "2026-12-25",
-          "pct_chg": 0.51,
-          "vol_ratio5": 1.03,
-          "close_pos": 0.68
-        },
-        {
-          "code": "603980",
-          "name": "吉华集团",
-          "date": "2026-12-25",
-          "pct_chg": -0.78,
-          "vol_ratio5": 1.02,
-          "close_pos": 0.47
         }
       ]
     }
