@@ -456,23 +456,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-29",
-          "pct_chg": 0.45,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "002851",
-          "name": "麦格米特",
-          "date": "2026-12-29",
-          "pct_chg": -0.21,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "000933",
-          "name": "神火股份",
-          "date": "2026-12-29",
-          "pct_chg": -1.31,
+          "pct_chg": 0.25,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -480,7 +464,7 @@
           "code": "000988",
           "name": "华工科技",
           "date": "2026-12-29",
-          "pct_chg": 1.5,
+          "pct_chg": 1.25,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -488,7 +472,15 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-29",
-          "pct_chg": -0.66,
+          "pct_chg": -0.83,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-29",
+          "pct_chg": -1.21,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -496,7 +488,15 @@
           "code": "603019",
           "name": "中科曙光",
           "date": "2026-12-29",
-          "pct_chg": 2.69,
+          "pct_chg": 2.71,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "002851",
+          "name": "麦格米特",
+          "date": "2026-12-29",
+          "pct_chg": -0.51,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -545,23 +545,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "date": "2026-12-29",
-          "pct_chg": -1.75,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601127",
-          "name": "赛力斯",
-          "date": "2026-12-29",
-          "pct_chg": -0.67,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-29",
-          "pct_chg": -0.66,
+          "pct_chg": -1.63,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -620,6 +604,22 @@
           "pct_chg": -0.57,
           "vol_ratio5": 0.88,
           "close_pos": 0.37
+        },
+        {
+          "code": "605288",
+          "name": "凯迪股份",
+          "date": "2026-12-28",
+          "pct_chg": -3.71,
+          "vol_ratio5": 0.84,
+          "close_pos": 0.37
+        },
+        {
+          "code": "605228",
+          "name": "神通科技",
+          "date": "2026-12-28",
+          "pct_chg": -1.61,
+          "vol_ratio5": 1.11,
+          "close_pos": 0.54
         }
       ]
     }
