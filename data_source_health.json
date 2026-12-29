@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:32:00",
+  "generated_at": "2026-12-29T09:41:34",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,10 +11,10 @@
     "latest_bar_date": "2026-12-28",
     "latest_indicator_date": "2026-12-28",
     "latest_signal_trade_date": "2026-12-28",
-    "dashboard_generated_at": "2026-12-29T09:21:54",
+    "dashboard_generated_at": "2026-12-29T09:32:02",
     "dashboard_trade_date": "2026-12-28",
     "dashboard_data_date": "2026-12-28",
-    "realtime_snapshot_generated_at": "2026-12-29T09:22:03",
+    "realtime_snapshot_generated_at": "2026-12-29T09:32:11",
     "stock_detail_count": 106,
     "watchlist_count": 9,
     "main_non_st": 3118,
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-29T09:25:39",
+      "latest_fetched_at": "2026-12-29T09:38:51",
       "age_days": 0,
       "status": "ok"
     },
@@ -93,39 +93,39 @@
       "ok": true,
       "status": 200,
       "latency_ms": 110,
-      "bytes_sampled": 460
+      "bytes_sampled": 461
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 131,
+      "latency_ms": 116,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 65,
+      "latency_ms": 89,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
-      "ok": false,
-      "status": null,
-      "latency_ms": 8762,
-      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1122,
+      "bytes_sampled": 512
     }
   },
   "publish": {
     "github_pages": {
-      "ok": false,
-      "status": null,
-      "latency_ms": 8762,
-      "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1122,
+      "bytes_sampled": 512
     },
     "github_repo_head": {
-      "ok": false,
+      "ok": true,
       "remote": "origin",
-      "head": null,
-      "error": "TimeoutExpired(['git', 'ls-remote', 'origin', 'HEAD'], 20)"
+      "head": "c223a372a38b2f5a8bb9298519a30e59a14de3d0",
+      "error": ""
     },
     "gitee_repo_head": {
       "ok": true,
@@ -174,12 +174,7 @@
     {
       "level": "P2",
       "item": "部分外部源探针失败",
-      "detail": "eastmoney_push2,dashboard_github_pages"
-    },
-    {
-      "level": "P1",
-      "item": "GitHub Pages 数据不可访问",
-      "detail": "{'ok': False, 'status': None, 'latency_ms': 8762, 'error': \"URLError(ConnectionResetError(104, 'Connection reset by peer'))\"}"
+      "detail": "eastmoney_push2"
     }
   ]
 }
