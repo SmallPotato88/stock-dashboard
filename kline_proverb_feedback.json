@@ -456,15 +456,7 @@
           "code": "601021",
           "name": "春秋航空",
           "date": "2026-12-31",
-          "pct_chg": 0.82,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "603799",
-          "name": "华友钴业",
-          "date": "2026-12-31",
-          "pct_chg": 2.58,
+          "pct_chg": 1.17,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -531,6 +523,14 @@
           "pct_chg": -0.85,
           "vol_ratio5": 1.61,
           "close_pos": 0.27
+        },
+        {
+          "code": "605377",
+          "name": "华旺科技",
+          "date": "2026-12-30",
+          "pct_chg": 0.54,
+          "vol_ratio5": 1.02,
+          "close_pos": 0.47
         }
       ]
     },
