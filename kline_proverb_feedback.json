@@ -453,6 +453,14 @@
       "avg_loss_pct": -1.949,
       "recent_samples": [
         {
+          "code": "000933",
+          "name": "神火股份",
+          "date": "2026-12-31",
+          "pct_chg": -0.63,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
           "code": "603799",
           "name": "华友钴业",
           "date": "2026-12-30",
@@ -523,14 +531,6 @@
           "pct_chg": 0.54,
           "vol_ratio5": 1.02,
           "close_pos": 0.47
-        },
-        {
-          "code": "605305",
-          "name": "中际联合",
-          "date": "2026-12-30",
-          "pct_chg": -0.4,
-          "vol_ratio5": 0.93,
-          "close_pos": 0.52
         }
       ]
     },
@@ -541,6 +541,14 @@
       "avg_win_pct": 2.034,
       "avg_loss_pct": -1.798,
       "recent_samples": [
+        {
+          "code": "002460",
+          "name": "赣锋锂业",
+          "date": "2026-12-31",
+          "pct_chg": 0.61,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
         {
           "code": "002851",
           "name": "麦格米特",
@@ -612,14 +620,6 @@
           "pct_chg": 0.0,
           "vol_ratio5": 1.05,
           "close_pos": 0.67
-        },
-        {
-          "code": "605338",
-          "name": "巴比食品",
-          "date": "2026-12-30",
-          "pct_chg": -0.81,
-          "vol_ratio5": 0.71,
-          "close_pos": 0.5
         }
       ]
     }
