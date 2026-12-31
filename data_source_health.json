@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:46:33",
+  "generated_at": "2026-12-31T13:11:56",
   "status": "warn",
   "decision_guard": "交易信号需降级一档；只允许轻仓观察或不操作。",
   "video_learning": {
@@ -11,7 +11,7 @@
     "latest_bar_date": "2026-12-30",
     "latest_indicator_date": "2026-12-30",
     "latest_signal_trade_date": "2026-12-30",
-    "dashboard_generated_at": "2026-12-31T12:36:38",
+    "dashboard_generated_at": "2026-12-31T12:51:53",
     "dashboard_trade_date": "2026-12-30",
     "dashboard_data_date": "2026-12-30",
     "realtime_snapshot_generated_at": "2026-12-31T11:27:04",
@@ -29,7 +29,7 @@
       "role": "实时行情/估值/涨跌停",
       "table": "quote_enrichment",
       "rows": 5073,
-      "latest_fetched_at": "2026-12-31T12:42:29",
+      "latest_fetched_at": "2026-12-31T13:05:40",
       "age_days": 0,
       "status": "ok"
     },
@@ -92,25 +92,25 @@
     "tencent_quote": {
       "ok": true,
       "status": 200,
-      "latency_ms": 110,
-      "bytes_sampled": 464
+      "latency_ms": 118,
+      "bytes_sampled": 463
     },
     "eastmoney_push2": {
       "ok": false,
       "status": null,
-      "latency_ms": 146,
+      "latency_ms": 163,
       "error": "RemoteDisconnected('Remote end closed connection without response')"
     },
     "cninfo_website": {
       "ok": true,
       "status": 200,
-      "latency_ms": 71,
+      "latency_ms": 68,
       "bytes_sampled": 512
     },
     "dashboard_github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 2364,
+      "latency_ms": 6318,
       "bytes_sampled": 512
     }
   },
@@ -118,14 +118,14 @@
     "github_pages": {
       "ok": true,
       "status": 200,
-      "latency_ms": 2364,
+      "latency_ms": 6318,
       "bytes_sampled": 512
     },
     "github_repo_head": {
-      "ok": true,
+      "ok": false,
       "remote": "origin",
-      "head": "320b66ae6b80b9b19bf403e85a34cad07450f476",
-      "error": ""
+      "head": null,
+      "error": "TimeoutExpired(['git', 'ls-remote', 'origin', 'HEAD'], 20)"
     },
     "gitee_repo_head": {
       "ok": true,
