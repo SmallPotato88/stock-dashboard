@@ -456,15 +456,7 @@
           "code": "002273",
           "name": "水晶光电",
           "date": "2026-12-31",
-          "pct_chg": 2.33,
-          "vol_ratio5": 0.0,
-          "close_pos": 0.0
-        },
-        {
-          "code": "601021",
-          "name": "春秋航空",
-          "date": "2026-12-31",
-          "pct_chg": 0.42,
+          "pct_chg": 2.28,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
@@ -472,7 +464,15 @@
           "code": "000933",
           "name": "神火股份",
           "date": "2026-12-31",
-          "pct_chg": 0.53,
+          "pct_chg": 1.01,
+          "vol_ratio5": 0.0,
+          "close_pos": 0.0
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "date": "2026-12-31",
+          "pct_chg": 0.29,
           "vol_ratio5": 0.0,
           "close_pos": 0.0
         },
